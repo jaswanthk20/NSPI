@@ -1,0 +1,25 @@
+# Client data and documents
+/data/
+/docs/
+/reports/
+/logs/
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Databases and generated datasets
+*.duckdb
+*.duckdb.wal
+*.parquet
+*.xlsx
+*.xls
+*.pdf
+
+# Environment variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
