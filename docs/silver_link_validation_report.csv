@@ -1,7 +1,0 @@
-child_table,child_column,parent_table,parent_column,status,issues
-bridge_outage_storm,outage_record_id,silver_outages,outage_record_id,PASSED,
-bridge_outage_storm,storm_record_id,silver_storm_events,storm_record_id,PASSED,
-bridge_outage_feeder,outage_record_id,silver_outages,outage_record_id,PASSED,
-bridge_outage_feeder,feeder_id,dim_feeder,feeder_id,PASSED,
-bridge_outage_feeder,alternative_feeder_id,dim_feeder,feeder_id,PASSED,
-dim_feeder,feeder_snapshot_id,silver_feeder_snapshots,feeder_snapshot_id,PASSED,
