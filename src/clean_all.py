@@ -11,7 +11,6 @@ SCRIPTS = [
     "clean_infoview_export.py",
     "clean_outages.py",
     "clean_restoration_projections.py",
-    "clean_scenario_planning.py",
     "clean_storm_events.py",
     "clean_storm_scenarios.py",
     "validate_cleaned.py"

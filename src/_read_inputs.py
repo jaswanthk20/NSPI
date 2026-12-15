@@ -467,10 +467,6 @@ def read_strategy_cells():
 
 def read_remaining_cells():
     sources = {
-        "scenario_planning": [
-            "2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx",
-            "Scenario Planning Model (2025.12.04 1400).xlsx"
-        ],
         "storm_scenarios": [
             "26-01-19 1046 2026-003 - Max Case WS Jan 19.xlsx",
             "26-01-19 1049 2026-003 - Half and Half WS Jan 19.xlsx",
@@ -658,8 +654,8 @@ def read_remaining_cells():
     # 4. VALIDATE
     # ==================================================
 
-    assert bronze["source_file"].nunique() == 8
-    assert bronze["workbook_group"].nunique() == 3
+    assert bronze["source_file"].nunique() == 6
+    assert bronze["workbook_group"].nunique() == 2
 
     assert not bronze.duplicated([
         "source_file",

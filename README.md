@@ -1,34 +1,25 @@
 # NSPI — Data cleaning
 
-Raw Excel workbooks are read directly into memory, cleaned and written to Parquet. The repository contains only the cleaning pipeline, not client datasets or generated documentation.
+Nine original data workbooks are cleaned into 26 Parquet tables. The two Scenario Planning Model workbooks remain unchanged in `models/`, excluded from cleaning. Raw workbooks and generated data stay local.
 
 ```
 data/
-  raw/       # original workbooks (local only)
-  cleaned/   # cleaned Parquet tables (local only)
+  raw/
+  cleaned/
+models/
 src/
-  _read_inputs.py
-  clean_all.py
-  clean_*.py
-  validate_cleaned.py
-docs/        # generated quality reports and dictionary (local only)
+docs/
 ```
 
-## Run
-
-Use Python 3.12 and install the pinned dependencies in requirements.txt. Place the 11 original workbooks in data/raw, using their original filenames. Run from the repository root:
+Run from the project root using Python 3.12 and the pinned requirements:
 
 ```powershell
-python -m pip install -r requirements.txt
 python src/clean_all.py
+python src/create_database.py
 ```
 
-For validation only: `python src/validate_cleaned.py`.
+The optional DuckDB catalog (`data/cleaned/nspi.duckdb`) contains 26 views in six logical schemas over existing Parquet files. No data is duplicated. Rebuild it after moving the project. Run `python src/validate_cleaned.py` for validation alone.
 
-The expected output for the current workbook versions is 38 cleaned tables, 459,649 records and 671 columns. The existing three derived relationship tables (two bridges and feeder dimension) are excluded; feeder snapshots remain. Existing data quality flags and proposed storm date corrections are retained. Forecasts already supplied by the client are cleaned as source data, not recalculated. No EDA or forecasting evaluation is executed.
+Expected release: 26 cleaned tables, 458,565 records and 485 columns. The existing quality flags, source lineage and proposed storm date corrections are retained. No new relationships, EDA or forecasting are generated. The schema design is in `SCHEMA.md`.
 
-The validation checks fixed release counts, keys and source lineage, and regenerates docs/data_dictionary.csv and docs/validation_report.csv. Source definitions and flagged anomalies still require client verification. Raw workbooks are never rewritten.
-
-## Migration
-
-Before checking out this branch or merging it, back up existing local data and docs outside the repository: previous commits tracked those files. Restore the original workbooks to data/raw and rerun cleaning. Existing data/silver outputs and data/bronze intermediates are not required. Keep the old outputs in the backup until the new results have been verified. Existing commit history is not rewritten.
+Client data and models are ignored by Git. Earlier commit history is not rewritten by this project.
