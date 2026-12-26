@@ -1,0 +1,51 @@
+snapshot_id,region,etr_classification,feeder_class,source_records
+2025-12-04_1600,Cape Breton,Rural,Rural,48
+2025-12-04_1600,Cape Breton,Suburban,Urban,31
+2025-12-04_1600,Cape Breton,Urban,Urban,8
+2025-12-04_1600,Metro,City Centre,City Centre,31
+2025-12-04_1600,Metro,Rural,Rural,20
+2025-12-04_1600,Metro,Suburban,Suburban,1
+2025-12-04_1600,Metro,Suburban,Urban,55
+2025-12-04_1600,Metro,Underground,City Centre,11
+2025-12-04_1600,Metro,Urban,Urban,26
+2025-12-04_1600,Northeast,Rural,Rural,70
+2025-12-04_1600,Northeast,Suburban,Urban,18
+2025-12-04_1600,Northeast,Urban,Urban,3
+2025-12-04_1600,West,Rural,Rural,96
+2025-12-04_1600,West,Suburban,Urban,30
+2025-12-04_1600,West,Urban,Urban,13
+2025-12-04_1700,Cape Breton,Rural,Rural,48
+2025-12-04_1700,Cape Breton,Suburban,Urban,31
+2025-12-04_1700,Cape Breton,Urban,Urban,8
+2025-12-04_1700,Metro,City Centre,City Centre,31
+2025-12-04_1700,Metro,Rural,Rural,20
+2025-12-04_1700,Metro,Suburban,Suburban,1
+2025-12-04_1700,Metro,Suburban,Urban,55
+2025-12-04_1700,Metro,Underground,City Centre,11
+2025-12-04_1700,Metro,Urban,Urban,26
+2025-12-04_1700,Northeast,Rural,Rural,70
+2025-12-04_1700,Northeast,Suburban,Urban,18
+2025-12-04_1700,Northeast,Urban,Urban,3
+2025-12-04_1700,West,Rural,Rural,96
+2025-12-04_1700,West,Suburban,Urban,30
+2025-12-04_1700,West,Urban,Urban,13
+2026-01-18_0900,Cape Breton,Rural,Rural,48
+2026-01-18_0900,Cape Breton,Suburban,Urban,31
+2026-01-18_0900,Cape Breton,Urban,Urban,8
+2026-01-18_0900,Metro,City Centre,City Centre,29
+2026-01-18_0900,Metro,Rural,Rural,20
+2026-01-18_0900,Metro,Suburban,Urban,59
+2026-01-18_0900,Metro,Underground,City Centre,11
+2026-01-18_0900,Metro,Urban,Urban,26
+2026-01-18_0900,Northeast,Rural,Rural,70
+2026-01-18_0900,Northeast,Suburban,Urban,18
+2026-01-18_0900,Northeast,Urban,Urban,3
+2026-01-18_0900,West,Rural,Rural,99
+2026-01-18_0900,West,Suburban,Urban,30
+2026-01-18_0900,West,Urban,Urban,13
+2026-01-19_REV5,,City Centre,City Centre,28
+2026-01-19_REV5,,Rural,Rural,220
+2026-01-19_REV5,,Suburban,Urban,135
+2026-01-19_REV5,,Underground,City Centre,11
+2026-01-19_REV5,,Urban,Urban,37
+2026-01-19_REV5,,,,4

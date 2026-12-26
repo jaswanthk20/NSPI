@@ -1,0 +1,55 @@
+region_class,priority,records,reference_errors,usable_values
+Cape BretonRural,0,1,1,0
+Cape BretonRural,1,1,1,0
+Cape BretonRural,2,1,1,0
+Cape BretonRural,3,1,1,0
+Cape BretonRural,4,1,1,0
+Cape BretonRural,5,1,1,0
+Cape BretonUrban,0,1,1,0
+Cape BretonUrban,1,1,1,0
+Cape BretonUrban,2,1,1,0
+Cape BretonUrban,3,1,1,0
+Cape BretonUrban,4,1,1,0
+Cape BretonUrban,5,1,1,0
+MetroCity Center,0,1,1,0
+MetroCity Center,1,1,1,0
+MetroCity Center,2,1,1,0
+MetroCity Center,3,1,1,0
+MetroCity Center,4,1,1,0
+MetroCity Center,5,1,1,0
+MetroRural,0,1,1,0
+MetroRural,1,1,1,0
+MetroRural,2,1,1,0
+MetroRural,3,1,1,0
+MetroRural,4,1,1,0
+MetroRural,5,1,1,0
+MetroUrban,0,1,1,0
+MetroUrban,1,1,1,0
+MetroUrban,2,1,1,0
+MetroUrban,3,1,1,0
+MetroUrban,4,1,1,0
+MetroUrban,5,1,1,0
+NortheastRural,0,1,1,0
+NortheastRural,1,1,1,0
+NortheastRural,2,1,1,0
+NortheastRural,3,1,1,0
+NortheastRural,4,1,1,0
+NortheastRural,5,1,1,0
+NortheastUrban,0,1,1,0
+NortheastUrban,1,1,1,0
+NortheastUrban,2,1,1,0
+NortheastUrban,3,1,1,0
+NortheastUrban,4,1,1,0
+NortheastUrban,5,1,1,0
+WestRural,0,1,1,0
+WestRural,1,1,1,0
+WestRural,2,1,1,0
+WestRural,3,1,1,0
+WestRural,4,1,1,0
+WestRural,5,1,1,0
+WestUrban,0,1,1,0
+WestUrban,1,1,1,0
+WestUrban,2,1,1,0
+WestUrban,3,1,1,0
+WestUrban,4,1,1,0
+WestUrban,5,1,1,0

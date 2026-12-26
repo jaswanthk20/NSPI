@@ -1,0 +1,25 @@
+scenario_id,weather_region,wind_speed_band_kmh,wind_direction,weather_type_1,severity_1_raw,weather_type_2,severity_2_raw,ground_condition_raw,foliage_season_raw,storm_id,scenario_name_from_filename,report_datetime_verification_status
+2026-003_1046,Valley,>35 to <=50,North,Wet Snow,>15cm,,,N,W,2026-003,Max Case WS,unverified
+2026-003_1046,South Shore,>35 to <=50,North,Wet Snow,>15cm,,,,,2026-003,Max Case WS,unverified
+2026-003_1046,Northern,>35 to <=50,North,Wet Snow,>15cm,,,,,2026-003,Max Case WS,unverified
+2026-003_1046,North Eastern,>50 to <=60,North,Wet Snow,>15cm,,,,,2026-003,Max Case WS,unverified
+2026-003_1046,Halifax,>50 to <=60,North,Wet Snow,>15cm,,,,,2026-003,Max Case WS,unverified
+2026-003_1046,Eastern Shore,>50 to <=60,North,Wet Snow,>15cm,,,,,2026-003,Max Case WS,unverified
+2026-003_1046,CB West,>50 to <=60,North,Wet Snow,>15cm,,,,,2026-003,Max Case WS,unverified
+2026-003_1046,CB East,>50 to <=60,North,Wet Snow,>15cm,,,,,2026-003,Max Case WS,unverified
+2026-003_1049,Valley,>35 to <=50,North,Wet Snow,7-10cm,Snow,1-10cm,N,W,2026-003,Half and Half WS,unverified
+2026-003_1049,South Shore,>35 to <=50,North,Wet Snow,7-10cm,Snow,1-10cm,,,2026-003,Half and Half WS,unverified
+2026-003_1049,Northern,>35 to <=50,North,Wet Snow,7-10cm,Snow,1-10cm,,,2026-003,Half and Half WS,unverified
+2026-003_1049,North Eastern,>50 to <=60,North,Wet Snow,7-10cm,Snow,1-10cm,,,2026-003,Half and Half WS,unverified
+2026-003_1049,Halifax,>50 to <=60,North,Wet Snow,7-10cm,Snow,1-10cm,,,2026-003,Half and Half WS,unverified
+2026-003_1049,Eastern Shore,>50 to <=60,North,Wet Snow,7-10cm,Snow,1-10cm,,,2026-003,Half and Half WS,unverified
+2026-003_1049,CB West,>50 to <=60,North,Wet Snow,7-10cm,Snow,1-10cm,,,2026-003,Half and Half WS,unverified
+2026-003_1049,CB East,>50 to <=60,North,Wet Snow,7-10cm,Snow,1-10cm,,,2026-003,Half and Half WS,unverified
+2026-003_1052,Valley,>35 to <=50,North,Wet Snow,11-15cm,Snow,1-10cm,N,W,2026-003,Half and Half WS (up one band),unverified
+2026-003_1052,South Shore,>35 to <=50,North,Wet Snow,11-15cm,Snow,1-10cm,,,2026-003,Half and Half WS (up one band),unverified
+2026-003_1052,Northern,>35 to <=50,North,Wet Snow,11-15cm,Snow,1-10cm,,,2026-003,Half and Half WS (up one band),unverified
+2026-003_1052,North Eastern,>50 to <=60,North,Wet Snow,11-15cm,Snow,1-10cm,,,2026-003,Half and Half WS (up one band),unverified
+2026-003_1052,Halifax,>50 to <=60,North,Wet Snow,11-15cm,Snow,1-10cm,,,2026-003,Half and Half WS (up one band),unverified
+2026-003_1052,Eastern Shore,>50 to <=60,North,Wet Snow,11-15cm,Snow,1-10cm,,,2026-003,Half and Half WS (up one band),unverified
+2026-003_1052,CB West,>50 to <=60,North,Wet Snow,11-15cm,Snow,1-10cm,,,2026-003,Half and Half WS (up one band),unverified
+2026-003_1052,CB East,>50 to <=60,North,Wet Snow,11-15cm,Snow,1-10cm,,,2026-003,Half and Half WS (up one band),unverified

@@ -1,0 +1,891 @@
+
+================================================================================
+Workbook: 2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx
+Worksheet: Summary
+Dimensions: 14 x 11
+Row 3: H: Scenario Planning Model V3.2
+Row 8: C: Storm Date | I: 2026-02-23 00:00:00
+Row 10: C: Date and Time of Plan | I: 2026-02-22 10:00:00
+Row 12: C: Date and Time of Forecast | I: 2026-02-22 10:00:00
+Row 14: C: Responsible | I: Damian Daniels
+
+================================================================================
+Workbook: 2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx
+Worksheet: Regional Scenarios
+Dimensions: 41 x 13
+Row 1: G: Scenario Planning Model V3.2
+Row 5: F: Restoration Difficulty Factor
+Row 6: F: 1
+Row 8: B: Scenario 1 | C: Crews | D: Customer Impact | E: Person-Hours  | F: First Customer Off | G: Start of Restoration | H: 95% of Cust. Restored | I: 100% of Cust. Restored | J: Event Duration (Days) | K: Min. # of Dx Crews | L: Restoration Rate
+(Cust/Day)
+Row 9: F: dd/mm/yyyy hh:mm  | G: dd/mm/yyyy hh:mm  | H: dd/mm/yyyy hh:mm  | I: dd/mm/yyyy hh:mm 
+Row 10: B: Metro | C: 34 | D: 19631.192037701996 | E: 498.2211950996452 | F: 2026-02-23 13:00:00 | G: 2026-02-24 06:00:00 | H: 2026-02-24 21:42:00.892000 | I: 2026-02-25 07:07:13.427000 | J: 1.7550165163193014 | K: 9 | L: 11185.759139676591
+Row 11: B: Cape Breton | C: 17 | D: 6566.997107793954 | E: 277.7653248590287 | F: 2026-02-23 19:00:00 | G: 2026-02-24 06:00:00 | H: 2026-02-24 23:30:22.385000 | I: 2026-02-25 10:00:35.815000 | J: 1.6254145302227698 | K: 5 | L: 4040.19835290504
+Row 12: B: West | C: 37 | D: 17166.08054377455 | E: 833.8580161515217 | F: 2026-02-23 10:00:00 | G: 2026-02-24 06:00:00 | H: 2026-02-25 06:08:47.284000 | I: 2026-02-25 20:38:03.654000 | J: 2.443097843279247 | K: 12 | L: 7026.3581915054965
+Row 13: B: Northeast | C: 30 | D: 10699.388227522164 | E: 432.46211164698775 | F: 2026-02-23 18:00:00 | G: 2026-02-24 06:00:00 | H: 2026-02-24 21:26:42.271000 | I: 2026-02-25 06:42:43.634000 | J: 1.5296716943994397 | K: 8 | L: 6994.565086544811
+Row 14: B: Scenario 1 Total | C: 118 | D: 54063.65791679266 | E: 2042.3066477571833 | F: 2026-02-23 10:00:00 | G: 2026-02-24 06:00:00 | H: 2026-02-25 06:08:47.284000 | I: 2026-02-25 20:38:03.654000 | J: 2.443097843279247 | K: 28 | L: 22129.14151822333
+Row 17: B: Scenario 2 | C: Crews | D: Customer Impact | E: Person-Hours  | F: First Customer Off | G: Start of Restoration | H: 95% of Cust. Restored | I: 100% of Cust. Restored | J: Event Duration (Days) | K: Min. # of Dx Crews | L: Restoration Rate
+(Cust/Day)
+Row 18: F: dd/mm/yyyy hh:mm  | G: dd/mm/yyyy hh:mm  | H: dd/mm/yyyy hh:mm  | I: dd/mm/yyyy hh:mm  | M: =IFERROR("(M)-"&MID(VLOOKUP("(M)*",#REF!,3,FALSE),SEARCH(":",VLOOKUP("(M)*",#REF!,3,FALSE),1)+2,20)&IF(MID(VLOOKUP("(M)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(M)*",#REF!,3,FALSE),1)+2,20)="","",", "&MID(VLOOKUP("(M)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(M)*",#REF!,3,FALSE),1)+2,20))&"  ","")&IFERROR("(N)-"&MID(VLOOKUP("(N)*",#REF!,3,FALSE),SEARCH(":",VLOOKUP("(N)*",#REF!,3,FALSE),1)+2,20)&IF(MID(VLOOKUP("(N)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(N)*",#REF!,3,FALSE),1)+2,20)="","",", "&MID(VLOOKUP("(N)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(N)*",#REF!,3,FALSE),1)+2,20)),"")
+Row 19: B: Metro | C: 34 | D: 19631.192037701996 | E: 498.2211950996452 | F: 2026-02-23 13:00:00 | G: 2026-02-24 06:00:00 | H: 2026-02-24 21:42:00.892000 | I: 2026-02-25 07:07:13.427000 | J: 1.7550165163193014 | K: 9 | L: 11185.759139676591 | M: =IFERROR("(NE)-"&MID(VLOOKUP("(NE)*",#REF!,3,FALSE),SEARCH(":",VLOOKUP("(NE)*",#REF!,3,FALSE),1)+2,20)&IF(MID(VLOOKUP("(NE)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(NE)*",#REF!,3,FALSE),1)+2,20)="","",", "&MID(VLOOKUP("(NE)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(NE)*",#REF!,3,FALSE),1)+2,20))&"  ","")&IFERROR("(ES)-"&MID(VLOOKUP("(ES)*",#REF!,3,FALSE),SEARCH(":",VLOOKUP("(ES)*",#REF!,3,FALSE),1)+2,20)&IF(MID(VLOOKUP("(ES)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(ES)*",#REF!,3,FALSE),1)+2,20)="","",", "&MID(VLOOKUP("(ES)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(ES)*",#REF!,3,FALSE),1)+2,20))&"  ","")&IFERROR("(CBW)-"&MID(VLOOKUP("(CBW)*",#REF!,3,FALSE),SEARCH(":",VLOOKUP("(CBW)*",#REF!,3,FALSE),1)+2,20)&IF(MID(VLOOKUP("(CBW)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(CBW)*",#REF!,3,FALSE),1)+2,20)="","",", "&MID(VLOOKUP("(CBW)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(CBW)*",#REF!,3,FALSE),1)+2,20))&"  ","")&IFERROR("(CBE)-"&MID(VLOOKUP("(CBE)*",#REF!,3,FALSE),SEARCH(":",VLOOKUP("(CBE)*",#REF!,3,FALSE),1)+2,20)&IF(MID(VLOOKUP("(CBE)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(CBE)*",#REF!,3,FALSE),1)+2,20)="","",", "&MID(VLOOKUP("(CBE)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(CBE)*",#REF!,3,FALSE),1)+2,20))&"  ","")
+Row 20: B: Cape Breton | C: 17 | D: 6566.997107793954 | E: 277.7653248590287 | F: 2026-02-23 19:00:00 | G: 2026-02-24 06:00:00 | H: 2026-02-24 23:30:22.385000 | I: 2026-02-25 10:00:35.815000 | J: 1.6254145302227698 | K: 5 | L: 4040.19835290504 | M: =IFERROR("(SS)-"&MID(VLOOKUP("(SS)*",#REF!,3,FALSE),SEARCH(":",VLOOKUP("(SS)*",#REF!,3,FALSE),1)+2,20)&IF(MID(VLOOKUP("(SS)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(SS)*",#REF!,3,FALSE),1)+2,20)="","",", "&MID(VLOOKUP("(SS)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(SS)*",#REF!,3,FALSE),1)+2,20))&"  ","")&IFERROR("(V)-"&MID(VLOOKUP("(V)*",#REF!,3,FALSE),SEARCH(":",VLOOKUP("(V)*",#REF!,3,FALSE),1)+2,20)&IF(MID(VLOOKUP("(V)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(V)*",#REF!,3,FALSE),1)+2,20)="","",", "&MID(VLOOKUP("(V)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(V)*",#REF!,3,FALSE),1)+2,20))&"  ","")
+Row 21: B: West | C: 37 | D: 17166.08054377455 | E: 833.8580161515217 | F: 2026-02-23 10:00:00 | G: 2026-02-24 06:00:00 | H: 2026-02-25 06:08:47.284000 | I: 2026-02-25 20:38:03.654000 | J: 2.443097843279247 | K: 12 | L: 7026.3581915054965
+...
+Row 37: B: Metro | C: 34 | D: 19631.192037701996 | E: 498.2211950996452 | F: 2026-02-23 13:00:00 | G: 2026-02-02 06:00:00 | H: 2026-02-02 21:42:00.892000 | I: 2026-02-03 07:07:13.427000 | J: -20.2449834836807 | K: 9 | L: -969.6818006063836
+Row 38: B: Cape Breton | C: 17 | D: 6566.997107793954 | E: 277.7653248590287 | F: 2026-02-23 19:00:00 | G: 2026-02-02 06:00:00 | H: 2026-02-02 23:30:22.385000 | I: 2026-02-03 10:00:35.815000 | J: -20.37458546977723 | K: 5 | L: -322.313163992227
+Row 39: B: West | C: 37 | D: 17166.08054377455 | E: 833.8580161515217 | F: 2026-02-23 10:00:00 | G: 2026-02-02 06:00:00 | H: 2026-02-03 06:08:47.284000 | I: 2026-02-03 20:38:03.654000 | J: -19.556902156720753 | K: 12 | L: -877.7504947467054
+Row 40: B: Northeast | C: 30 | D: 10699.388227522164 | E: 432.46211164698775 | F: 2026-02-23 18:00:00 | G: 2026-02-02 06:00:00 | H: 2026-02-02 21:26:42.271000 | I: 2026-02-03 06:42:43.634000 | J: -20.47032830560056 | K: 8 | L: -522.6779008031285
+Row 41: B: Scenario 4 Total | C: 118 | D: 54063.65791679266 | E: 2042.3066477571833 | F: 2026-02-23 10:00:00 | G: 2026-02-02 06:00:00 | H: 2026-02-03 06:08:47.284000 | I: 2026-02-03 20:38:03.654000 | J: -19.556902156720753 | K: 28 | L: -2764.4285114047893
+
+================================================================================
+Workbook: 2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx
+Worksheet: Regional Crew Allocation
+Dimensions: 71 x 23
+Row 1: H: Scenario Planning Model V3.2
+Row 8: B: Crew Allocation
+Row 9: C: Scenario One | G: Scenario Two | K: Scenario Three | O: Scenario Four
+Row 10: C: Crew Days | D: # of Events | E: Crews | F: Days of Restoration | G: Crew Days | H: # of Events | I: Crews | J: Days of Restoration | K: Crew Days | L: # of Events | M: Crews | N: Days of Restoration | O: Crew Days | P: # of Events | Q: Crews
+Row 11: B: Provincial | C: 145.87904626837025 | D: 513 | E: 118 | F: 1.6097645099450226 | G: 145.87904626837025 | H: 513 | I: 118 | J: 1.6097645099450226 | K: 145.87904626837025 | L: 513 | M: 118 | N: 1.6097645099450226 | O: 145.87904626837025 | P: 513
+Row 12: B: Metro | C: 35.58722822140323 | D: 125 | E: 34 | F: 1.046683182982448 | G: 35.58722822140323 | H: 125 | I: 34 | J: 1.046683182982448 | K: 35.58722822140323 | L: 125 | M: 34 | N: 1.046683182982448 | O: 35.58722822140323 | P: 125
+Row 13: B: Cape Breton | C: 19.840380347073477 | D: 70 | E: 17 | F: 1.1670811968866752 | G: 19.840380347073477 | H: 70 | I: 17 | J: 1.1670811968866752 | K: 19.840380347073477 | L: 70 | M: 17 | N: 1.1670811968866752 | O: 19.840380347073477 | P: 70
+Row 14: B: West | C: 59.56128686796584 | D: 209 | E: 37 | F: 1.6097645099450226 | G: 59.56128686796584 | H: 209 | I: 37 | J: 1.6097645099450226 | K: 59.56128686796584 | L: 209 | M: 37 | N: 1.6097645099450226 | O: 59.56128686796584 | P: 209
+Row 15: B: Northeast | C: 30.890150831927695 | D: 109 | E: 30 | F: 1.0296716943975899 | G: 30.890150831927695 | H: 109 | I: 30 | J: 1.0296716943975899 | K: 30.890150831927695 | L: 109 | M: 30 | N: 1.0296716943975899 | O: 30.890150831927695 | P: 109
+Row 17: C: Crew Hour per Event | D: 4 | F: % of storm duration where 95% of customers are restored
+Row 18: C: Estimated Hours per day | D: 14 | F: Scenario 1 | I: 0.625
+Row 19: C: Day Format | D: Day | F: Scenario 2 | I: 0.625
+Row 20: F: Scenario 3 | I: 0.625
+Row 21: F: Scenario 4 | I: 0.625
+Row 26: E: IDEAL
+...
+Row 36: D: Metro
+Row 37: D: CB
+Row 38: D: West
+Row 39: D: NE
+Row 40: D: Total | E: 0
+
+================================================================================
+Workbook: 2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx
+Worksheet: Restoration Target
+Dimensions: 58 x 13
+Row 1: G: Scenario Planning Model V3.2
+Row 8: B: Start Date | D: 2019-10-18 06:00:00
+Row 11: B: Scenario 1
+Row 13: B: PLT Hours | C: 2042.3066477571833
+Row 14: B: Customers Impacted | C: 54063.65791679266
+Row 15: B: Productive Hrs per Day | C: 14
+Row 16: B: 95% Restore Factor | C: 0.625
+Row 17: B: Date of Restoration | D: 2019-10-18 06:00:00 | E: 2019-10-19 06:00:00 | F: 2019-10-20 06:00:00 | G: 2019-10-21 06:00:00 | H: 2019-10-22 06:00:00 | I: 2019-10-23 06:00:00 | J: 2019-10-24 06:00:00 | K: 2019-10-25 06:00:00
+Row 18: B: Day of Restoration | D: Fri | E: Sat | F: Sun | G: Mon | H: Tue | I: Wed | J: Thu | K: Fri
+Row 19: B: Crews Required (95% Customers Restored) | D: 45.5872019588657 | E: 22.79360097943285 | F: 15.195733986288566 | G: 11.396800489716425 | H: 9.11744039177314 | I: 7.597866993144283 | J: 6.5124574226951 | K: 5.698400244858212
+Row 20: B: Crews Required (100% Customers Restored) | D: 72.93952313418512 | E: 36.46976156709256 | F: 24.313174378061706 | G: 18.23488078354628 | H: 14.587904626837025 | I: 12.156587189030853 | J: 10.41993187631216 | K: 9.11744039177314
+Row 21: B: # Days (95% Customers) | D: 1 | E: 2 | F: 3 | G: 4 | H: 5 | I: 6 | J: 7 | K: 8
+Row 23: B: Scenario 2
+Row 25: B: PLT Hours | C: 2042.3066477571833
+Row 26: B: Customers Impacted | C: 54063.65791679266
+...
+Row 54: B: Date of Restoration | D: 2019-10-18 06:00:00 | E: 2019-10-19 06:00:00 | F: 2019-10-20 06:00:00 | G: 2019-10-21 06:00:00 | H: 2019-10-22 06:00:00 | I: 2019-10-23 06:00:00 | J: 2019-10-24 06:00:00 | K: 2019-10-25 06:00:00
+Row 55: B: Day of Restoration | D: Fri | E: Sat | F: Sun | G: Mon | H: Tue | I: Wed | J: Thu | K: Fri
+Row 56: B: Crews Required (95% Customers Restored) | D: 45.5872019588657 | E: 22.79360097943285 | F: 15.195733986288566 | G: 11.396800489716425 | H: 9.11744039177314 | I: 7.597866993144283 | J: 6.5124574226951 | K: 5.698400244858212
+Row 57: B: Crews Required (100% Customers Restored) | D: 72.93952313418512 | E: 36.46976156709256 | F: 24.313174378061706 | G: 18.23488078354628 | H: 14.587904626837025 | I: 12.156587189030853 | J: 10.41993187631216 | K: 9.11744039177314
+Row 58: B: # Days (95% Customers) | D: 1 | E: 2 | F: 3 | G: 4 | H: 5 | I: 6 | J: 7 | K: 8
+
+================================================================================
+Workbook: 2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx
+Worksheet: Restoration Target Graphs
+Dimensions: 1 x 1
+
+================================================================================
+Workbook: 2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx
+Worksheet: Depot Breakdown
+Dimensions: 168 x 12
+Row 1: E: Scenario Planning Model V3.2
+Row 8: B: Scenario 1 | D: Damage Prediction
+Row 9: B: Region | C: Depot | D: Customers Out  | E: Line-Crew PersonHours  | F: Tree-Crew PersonHours  | G: Transmission-Crew PersonHours  | H: Feeders Off  | I: PLT Crew Hours | J: Tree Crew Hours | K: Tx Crew Hours | L: Total Crew Hours
+Row 10: B: Cape Breton | C: SYD | D: 4271.708447643001 | H: 3.9045190062688 | I: 139.6622746288648 | J: 52.22919012321814 | K: 0 | L: 191.89146475208292
+Row 11: B: Cape Breton | C: PHA | D: 460.38502736200013 | H: 0.736701699296 | I: 29.841337365280527 | J: 18.471244085851577 | K: 0 | L: 48.312581451132104
+Row 12: B: Cape Breton | C: RIB | D: 511.6016518145001 | H: 0.44202101957760004 | I: 26.766217612098156 | J: 19.603014294741556 | K: 0 | L: 46.369231906839715
+Row 13: B: Cape Breton | C: BAD | D: 355.29012710750004 | H: 0.6630315293664001 | I: 27.005365925609205 | J: 17.635003975375003 | K: 0 | L: 44.64036990098421
+Row 14: B: Cape Breton | C: ING | D: 227.08389693244862 | H: 0.30892772203380003 | I: 14.222745852975553 | J: 11.603841179005935 | K: 0 | L: 25.82658703198149
+Row 15: B: Cape Breton | C: CHC | D: 377.63559992408585 | H: 0.4119036293784 | I: 20.863020812927772 | J: 15.3306899842746 | K: 0 | L: 36.19371079720237
+Row 16: B: Cape Breton | C: MAB | D: 363.2923570104181 | H: 0.2059518146892 | I: 19.404362661272675 | J: 18.41473652623851 | K: 0 | L: 37.819099187511185
+Row 17: B: Northeast | C: GOS | D: 247.00697067750002 | H: 0.17709738723600002 | I: 15.331255450519606 | J: 12.784124882972733 | K: 0 | L: 28.11538033349234
+Row 18: B: Northeast | C: GUY | D: 184.60996423937502 | H: 0.4132272368840001 | I: 14.871259815870607 | J: 8.878563064057904 | K: 0 | L: 23.74982287992851
+Row 19: B: Metro | C: DAR | D: 5611.189792925999 | H: 3.1998581020672003 | I: 144.03033092057152 | J: 61.87106670050564 | K: 0 | L: 205.90139762107714
+Row 20: B: Metro | C: HFX | D: 7330.8309568939985 | H: 3.1998581020672003 | I: 134.0974710446581 | J: 39.407703721659125 | K: 0 | L: 173.50517476631723
+Row 21: B: Metro | C: SAC | D: 3588.9410516839994 | H: 1.4366709846016001 | I: 103.57398380518772 | J: 61.250233179280826 | K: 0 | L: 164.82421698446853
+...
+Row 163: B: Total | D: 54063.657916792654 | H: 43.605525560620904 | I: 2042.3066477571829 | J: 1157.2852148184106 | K: 0 | L: 3199.5918625755953
+Row 165: C: Cape Breton | D: 6566.997107793954 | E: 0 | F: 0 | G: 0 | H: 6.673056420610201 | I: 277.7653248590287 | J: 153.2877201687053 | K: 0 | L: 431.05304502773396
+Row 166: C: Metro | D: 20842.60414747493 | E: 0 | F: 0 | G: 0 | H: 9.852532962168802 | I: 560.5587535745033 | J: 297.9771854881435 | K: 0 | L: 858.5359390626468
+Row 167: C: Northeast | D: 10699.388227522164 | E: 0 | F: 0 | G: 0 | H: 8.8570953829518 | I: 432.46211164698775 | J: 258.6496588674613 | K: 0 | L: 691.1117705144491
+Row 168: C: West | D: 15954.66843400162 | E: 0 | F: 0 | G: 0 | H: 18.2228407948901 | I: 771.5204576766637 | J: 447.3706502941008 | K: 0 | L: 1218.8911079707643
+
+================================================================================
+Workbook: 2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx
+Worksheet: Depot Allocation
+Dimensions: 169 x 27
+Row 1: E: Scenario Planning Model V3.2
+Row 8: B: Scenario 1 | D: Damage Prediction | N: PLT Crews | U: Tree Crews
+Row 9: B: Region | C: Depot | D: Customers Out  | E: Line-Crew PersonHours  | F: Tree-Crew PersonHours  | G: Transmission-Crew PersonHours  | H: Feeders Off  | I: PLT Crew Hours | J: Tree Crew Hours | K: Tx Crew Hours | L: Total Crew Hours | N: NSPI Day | O: NSPI Night | P: External Crews | Q: Total Crews
+Row 10: B: Cape Breton | C: SYD | D: 4271.708447643001 | H: 3.9045190062688 | I: 139.6622746288648 | J: 52.22919012321814 | K: 0 | L: 191.89146475208292 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+Row 11: B: Cape Breton | C: PHA | D: 460.38502736200013 | H: 0.736701699296 | I: 29.841337365280527 | J: 18.471244085851577 | K: 0 | L: 48.312581451132104 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+Row 12: B: Cape Breton | C: RIB | D: 511.6016518145001 | H: 0.44202101957760004 | I: 26.766217612098156 | J: 19.603014294741556 | K: 0 | L: 46.369231906839715 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+Row 13: B: Cape Breton | C: BAD | D: 355.29012710750004 | H: 0.6630315293664001 | I: 27.005365925609205 | J: 17.635003975375003 | K: 0 | L: 44.64036990098421 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+Row 14: B: Cape Breton | C: ING | D: 227.08389693244862 | H: 0.30892772203380003 | I: 14.222745852975553 | J: 11.603841179005935 | K: 0 | L: 25.82658703198149 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+Row 15: B: Cape Breton | C: CHC | D: 377.63559992408585 | H: 0.4119036293784 | I: 20.863020812927772 | J: 15.3306899842746 | K: 0 | L: 36.19371079720237 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+Row 16: B: Cape Breton | C: MAB | D: 363.2923570104181 | H: 0.2059518146892 | I: 19.404362661272675 | J: 18.41473652623851 | K: 0 | L: 37.819099187511185 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+Row 17: B: Northeast | C: GOS | D: 247.00697067750002 | H: 0.17709738723600002 | I: 15.331255450519606 | J: 12.784124882972733 | K: 0 | L: 28.11538033349234 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+Row 18: B: Northeast | C: GUY | D: 184.60996423937502 | H: 0.4132272368840001 | I: 14.871259815870607 | J: 8.878563064057904 | K: 0 | L: 23.74982287992851 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+Row 19: B: Metro | C: DAR | D: 5611.189792925999 | H: 3.1998581020672003 | I: 144.03033092057152 | J: 61.87106670050564 | K: 0 | L: 205.90139762107714 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+Row 20: B: Metro | C: HFX | D: 7330.8309568939985 | H: 3.1998581020672003 | I: 134.0974710446581 | J: 39.407703721659125 | K: 0 | L: 173.50517476631723 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+Row 21: B: Metro | C: SAC | D: 3588.9410516839994 | H: 1.4366709846016001 | I: 103.57398380518772 | J: 61.250233179280826 | K: 0 | L: 164.82421698446853 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+...
+Row 165: C: Cape Breton | D: 6566.997107793954 | E: 0 | F: 0 | G: 0 | H: 6.673056420610201 | I: 277.7653248590287 | J: 153.2877201687053 | K: 0 | L: 431.05304502773396 | N: 0 | O: 0 | P: 0 | Q: 0 | R: 0
+Row 166: C: Metro | D: 20842.60414747493 | E: 0 | F: 0 | G: 0 | H: 9.852532962168802 | I: 560.5587535745033 | J: 297.9771854881435 | K: 0 | L: 858.5359390626468 | N: 0 | O: 0 | P: 0 | Q: 0 | R: 0
+Row 167: C: Northeast | D: 10699.388227522164 | E: 0 | F: 0 | G: 0 | H: 8.8570953829518 | I: 432.46211164698775 | J: 258.6496588674613 | K: 0 | L: 691.1117705144491 | N: 0 | O: 0 | P: 0 | Q: 0 | R: 0
+Row 168: C: West | D: 15954.66843400162 | E: 0 | F: 0 | G: 0 | H: 18.2228407948901 | I: 771.5204576766637 | J: 447.3706502941008 | K: 0 | L: 1218.8911079707643 | N: 0 | O: 0 | P: 0 | Q: 0 | R: 0
+Row 169: N: Available External Crews | P: 0 | Q: True | U: Available External Crews | V: 0 | W: True
+
+================================================================================
+Workbook: 2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx
+Worksheet: Scenario 1
+Dimensions: 57 x 15
+Row 1: M: 2026-02-22 14:42:33
+Row 4: I: 2026-007 Feb 23 - Expected
+Row 6: A: Region | B: Wind Speed (kmh) | C: Wind Direction | D: Wind Duration | E: Weather Type 1 | F: Severity 1 | G: Weather Type 2 | H: Severity 2 | J: Ground Soft/Normal/Hard or Frozen | K: Foliage / Season
+Row 7: A: Valley | B: >80 to <=90 | C: North | D: <=3 | E: Snow | F: 11-25cm | J: H | K: W
+Row 8: A: South Shore | B: >90 to <=100 | C: North | D: >3 to <=6 | E: Wet Snow | F: 7-10cm | G: Snow | H: 11-25cm
+Row 9: A: Northern | B: >70 to <=80 | C: North | D: <=3 | E: Wet Snow | F: 2-3cm | G: Snow | H: 11-25cm
+Row 10: A: North Eastern | B: >80 to <=90 | C: North | D: <=3 | E: Wet Snow | F: 4-6cm | G: Snow | H: 11-25cm
+Row 11: A: Halifax | B: >80 to <=90 | C: North | D: <=3 | E: Wet Snow | F: 7-10cm | G: Snow | H: 11-25cm
+Row 12: A: Eastern Shore | B: >80 to <=90 | C: East | D: <=3 | E: Wet Snow | F: 4-6cm | G: Snow | H: 11-25cm
+Row 13: A: CB West | B: >90 to <=100 | C: East | D: <=3 | E: Wet Snow | F: 4-6cm | G: Snow | H: 11-25cm
+Row 14: A: CB East | B: >80 to <=90 | C: East | D: <=3 | E: Wet Snow | F: 4-6cm | G: Snow | H: 11-25cm
+Row 17: B: Customers Out/PH to Repair | F: Damages
+Row 18: A: Region | B: Customers Out | C: PLT Person Hrs | D: Vegetation Person Hrs | E: Transmission Person Hrs | F: Feeders Off | G: Branch-Lines Off | H: Services | I: Conductor Spans | J: Transformers | K: Poles | L: Trees on Spans | M: Transmission Structures
+Row 19: A: West | B: 17166.08054377455 | C: 833.8580161515217 | D: 493.8840222783585 | E: 0 | F: 18.9982252634397 | G: 101.25446617199998 | H: 69.40045756672001 | I: 32.1269628296133 | J: 11.824674318431848 | K: 21.197102460574353 | L: 949.7624878825361 | M: 0
+Row 20: A: Metro | B: 19631.192037701996 | C: 498.2211950996452 | D: 251.4638135038859 | E: 0 | F: 9.077148493619202 | G: 49.577824443999994 | H: 81.39748456780498 | I: 14.226446767939999 | J: 4.7200640996717995 | K: 10.6757283609959 | L: 405.6108616443824 | M: 0
+...
+Row 53: A: BRT | B: 249.3919253525001 | C: 6.475240579164268 | D: 5.166149563908726 | E: 0 | F: 0.2636527940496 | G: 0.5220837720000003 | H: 0.4021415828499998 | I: 0.32511136401000007 | J: 0.08699733595635004 | K: 0.07063238208234998 | L: 4.691855682765102 | M: 0
+Row 54: A: DIG | B: 209.3027560435001 | C: 5.324900486010334 | D: 4.550934624613908 | E: 0 | F: 0.2050632842608 | G: 0.4060651560000003 | H: 0.3374982629899998 | I: 0.27745923033000003 | J: 0.06889968528750004 | K: 0.06027967194754999 | L: 4.004162298428301 | M: 0
+Row 55: A: KIN | B: 381.27996491475017 | C: 7.4040450075463795 | D: 5.161519804811377 | E: 0 | F: 0.292947548944 | G: 0.5800930800000004 | H: 0.6148095147149997 | I: 0.32474721015 | J: 0.10181842381375006 | K: 0.07055326748524998 | L: 4.686600383976501 | M: 0
+Row 56: A: CLA | B: 173.90841470175008 | C: 4.028142883364173 | D: 3.931811661543455 | E: 0 | F: 0.1171790195776 | G: 0.23203723200000018 | H: 0.2804252986949998 | I: 0.23110764615 | J: 0.06023363598245003 | K: 0.050209513945249994 | L: 3.335237838336501 | M: 0
+Row 57: A: COL | B: 860.2523075310003 | C: 17.942739542380316 | D: 10.498020303057839 | E: 0 | F: 0.8495478919376 | G: 1.6822699320000014 | H: 1.3871468537399991 | I: 0.7887832717500001 | J: 0.23508572620095014 | K: 0.17136786836124998 | L: 11.383352554592502 | M: 0
+
+================================================================================
+Workbook: 2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx
+Worksheet: Scenario 2
+Dimensions: 57 x 15
+Row 1: M: 2026-02-22 14:42:33
+Row 4: I: 2026-007 Feb 23 - Expected
+Row 6: A: Region | B: Wind Speed (kmh) | C: Wind Direction | D: Wind Duration | E: Weather Type 1 | F: Severity 1 | G: Weather Type 2 | H: Severity 2 | J: Ground Soft/Normal/Hard or Frozen | K: Foliage / Season
+Row 7: A: Valley | B: >80 to <=90 | C: North | D: <=3 | E: Snow | F: 11-25cm | J: H | K: W
+Row 8: A: South Shore | B: >90 to <=100 | C: North | D: >3 to <=6 | E: Wet Snow | F: 7-10cm | G: Snow | H: 11-25cm
+Row 9: A: Northern | B: >70 to <=80 | C: North | D: <=3 | E: Wet Snow | F: 2-3cm | G: Snow | H: 11-25cm
+Row 10: A: North Eastern | B: >80 to <=90 | C: North | D: <=3 | E: Wet Snow | F: 4-6cm | G: Snow | H: 11-25cm
+Row 11: A: Halifax | B: >80 to <=90 | C: North | D: <=3 | E: Wet Snow | F: 7-10cm | G: Snow | H: 11-25cm
+Row 12: A: Eastern Shore | B: >80 to <=90 | C: East | D: <=3 | E: Wet Snow | F: 4-6cm | G: Snow | H: 11-25cm
+Row 13: A: CB West | B: >90 to <=100 | C: East | D: <=3 | E: Wet Snow | F: 4-6cm | G: Snow | H: 11-25cm
+Row 14: A: CB East | B: >80 to <=90 | C: East | D: <=3 | E: Wet Snow | F: 4-6cm | G: Snow | H: 11-25cm
+Row 17: B: Customers Out/PH to Repair | F: Damages
+Row 18: A: Region | B: Customers Out | C: PLT Person Hrs | D: Vegetation Person Hrs | E: Transmission Person Hrs | F: Feeders Off | G: Branch-Lines Off | H: Services | I: Conductor Spans | J: Transformers | K: Poles | L: Trees on Spans | M: Transmission Structures
+Row 19: A: West | B: 17166.08054377455 | C: 833.8580161515217 | D: 493.8840222783585 | E: 0 | F: 18.9982252634397 | G: 101.25446617199998 | H: 69.40045756672001 | I: 32.1269628296133 | J: 11.824674318431848 | K: 21.197102460574353 | L: 949.7624878825361 | M: 0
+Row 20: A: Metro | B: 19631.192037701996 | C: 498.2211950996452 | D: 251.4638135038859 | E: 0 | F: 9.077148493619202 | G: 49.577824443999994 | H: 81.39748456780498 | I: 14.226446767939999 | J: 4.7200640996717995 | K: 10.6757283609959 | L: 405.6108616443824 | M: 0
+...
+Row 53: A: BRT | B: 249.3919253525001 | C: 6.475240579164268 | D: 5.166149563908726 | E: 0 | F: 0.2636527940496 | G: 0.5220837720000003 | H: 0.4021415828499998 | I: 0.32511136401000007 | J: 0.08699733595635004 | K: 0.07063238208234998 | L: 4.691855682765102 | M: 0
+Row 54: A: DIG | B: 209.3027560435001 | C: 5.324900486010334 | D: 4.550934624613908 | E: 0 | F: 0.2050632842608 | G: 0.4060651560000003 | H: 0.3374982629899998 | I: 0.27745923033000003 | J: 0.06889968528750004 | K: 0.06027967194754999 | L: 4.004162298428301 | M: 0
+Row 55: A: KIN | B: 381.27996491475017 | C: 7.4040450075463795 | D: 5.161519804811377 | E: 0 | F: 0.292947548944 | G: 0.5800930800000004 | H: 0.6148095147149997 | I: 0.32474721015 | J: 0.10181842381375006 | K: 0.07055326748524998 | L: 4.686600383976501 | M: 0
+Row 56: A: CLA | B: 173.90841470175008 | C: 4.028142883364173 | D: 3.931811661543455 | E: 0 | F: 0.1171790195776 | G: 0.23203723200000018 | H: 0.2804252986949998 | I: 0.23110764615 | J: 0.06023363598245003 | K: 0.050209513945249994 | L: 3.335237838336501 | M: 0
+Row 57: A: COL | B: 860.2523075310003 | C: 17.942739542380316 | D: 10.498020303057839 | E: 0 | F: 0.8495478919376 | G: 1.6822699320000014 | H: 1.3871468537399991 | I: 0.7887832717500001 | J: 0.23508572620095014 | K: 0.17136786836124998 | L: 11.383352554592502 | M: 0
+
+================================================================================
+Workbook: 2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx
+Worksheet: Scenario 3
+Dimensions: 57 x 15
+Row 1: M: 2026-02-22 14:42:33
+Row 4: I: 2026-007 Feb 23 - Expected
+Row 6: A: Region | B: Wind Speed (kmh) | C: Wind Direction | D: Wind Duration | E: Weather Type 1 | F: Severity 1 | G: Weather Type 2 | H: Severity 2 | J: Ground Soft/Normal/Hard or Frozen | K: Foliage / Season
+Row 7: A: Valley | B: >80 to <=90 | C: North | D: <=3 | E: Snow | F: 11-25cm | J: H | K: W
+Row 8: A: South Shore | B: >90 to <=100 | C: North | D: >3 to <=6 | E: Wet Snow | F: 7-10cm | G: Snow | H: 11-25cm
+Row 9: A: Northern | B: >70 to <=80 | C: North | D: <=3 | E: Wet Snow | F: 2-3cm | G: Snow | H: 11-25cm
+Row 10: A: North Eastern | B: >80 to <=90 | C: North | D: <=3 | E: Wet Snow | F: 4-6cm | G: Snow | H: 11-25cm
+Row 11: A: Halifax | B: >80 to <=90 | C: North | D: <=3 | E: Wet Snow | F: 7-10cm | G: Snow | H: 11-25cm
+Row 12: A: Eastern Shore | B: >80 to <=90 | C: East | D: <=3 | E: Wet Snow | F: 4-6cm | G: Snow | H: 11-25cm
+Row 13: A: CB West | B: >90 to <=100 | C: East | D: <=3 | E: Wet Snow | F: 4-6cm | G: Snow | H: 11-25cm
+Row 14: A: CB East | B: >80 to <=90 | C: East | D: <=3 | E: Wet Snow | F: 4-6cm | G: Snow | H: 11-25cm
+Row 17: B: Customers Out/PH to Repair | F: Damages
+Row 18: A: Region | B: Customers Out | C: PLT Person Hrs | D: Vegetation Person Hrs | E: Transmission Person Hrs | F: Feeders Off | G: Branch-Lines Off | H: Services | I: Conductor Spans | J: Transformers | K: Poles | L: Trees on Spans | M: Transmission Structures
+Row 19: A: West | B: 17166.08054377455 | C: 833.8580161515217 | D: 493.8840222783585 | E: 0 | F: 18.9982252634397 | G: 101.25446617199998 | H: 69.40045756672001 | I: 32.1269628296133 | J: 11.824674318431848 | K: 21.197102460574353 | L: 949.7624878825361 | M: 0
+Row 20: A: Metro | B: 19631.192037701996 | C: 498.2211950996452 | D: 251.4638135038859 | E: 0 | F: 9.077148493619202 | G: 49.577824443999994 | H: 81.39748456780498 | I: 14.226446767939999 | J: 4.7200640996717995 | K: 10.6757283609959 | L: 405.6108616443824 | M: 0
+...
+Row 53: A: BRT | B: 249.3919253525001 | C: 6.475240579164268 | D: 5.166149563908726 | E: 0 | F: 0.2636527940496 | G: 0.5220837720000003 | H: 0.4021415828499998 | I: 0.32511136401000007 | J: 0.08699733595635004 | K: 0.07063238208234998 | L: 4.691855682765102 | M: 0
+Row 54: A: DIG | B: 209.3027560435001 | C: 5.324900486010334 | D: 4.550934624613908 | E: 0 | F: 0.2050632842608 | G: 0.4060651560000003 | H: 0.3374982629899998 | I: 0.27745923033000003 | J: 0.06889968528750004 | K: 0.06027967194754999 | L: 4.004162298428301 | M: 0
+Row 55: A: KIN | B: 381.27996491475017 | C: 7.4040450075463795 | D: 5.161519804811377 | E: 0 | F: 0.292947548944 | G: 0.5800930800000004 | H: 0.6148095147149997 | I: 0.32474721015 | J: 0.10181842381375006 | K: 0.07055326748524998 | L: 4.686600383976501 | M: 0
+Row 56: A: CLA | B: 173.90841470175008 | C: 4.028142883364173 | D: 3.931811661543455 | E: 0 | F: 0.1171790195776 | G: 0.23203723200000018 | H: 0.2804252986949998 | I: 0.23110764615 | J: 0.06023363598245003 | K: 0.050209513945249994 | L: 3.335237838336501 | M: 0
+Row 57: A: COL | B: 860.2523075310003 | C: 17.942739542380316 | D: 10.498020303057839 | E: 0 | F: 0.8495478919376 | G: 1.6822699320000014 | H: 1.3871468537399991 | I: 0.7887832717500001 | J: 0.23508572620095014 | K: 0.17136786836124998 | L: 11.383352554592502 | M: 0
+
+================================================================================
+Workbook: 2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx
+Worksheet: Scenario 4
+Dimensions: 57 x 15
+Row 1: M: 2026-02-22 14:42:33
+Row 4: I: 2026-007 Feb 23 - Expected
+Row 6: A: Region | B: Wind Speed (kmh) | C: Wind Direction | D: Wind Duration | E: Weather Type 1 | F: Severity 1 | G: Weather Type 2 | H: Severity 2 | J: Ground Soft/Normal/Hard or Frozen | K: Foliage / Season
+Row 7: A: Valley | B: >80 to <=90 | C: North | D: <=3 | E: Snow | F: 11-25cm | J: H | K: W
+Row 8: A: South Shore | B: >90 to <=100 | C: North | D: >3 to <=6 | E: Wet Snow | F: 7-10cm | G: Snow | H: 11-25cm
+Row 9: A: Northern | B: >70 to <=80 | C: North | D: <=3 | E: Wet Snow | F: 2-3cm | G: Snow | H: 11-25cm
+Row 10: A: North Eastern | B: >80 to <=90 | C: North | D: <=3 | E: Wet Snow | F: 4-6cm | G: Snow | H: 11-25cm
+Row 11: A: Halifax | B: >80 to <=90 | C: North | D: <=3 | E: Wet Snow | F: 7-10cm | G: Snow | H: 11-25cm
+Row 12: A: Eastern Shore | B: >80 to <=90 | C: East | D: <=3 | E: Wet Snow | F: 4-6cm | G: Snow | H: 11-25cm
+Row 13: A: CB West | B: >90 to <=100 | C: East | D: <=3 | E: Wet Snow | F: 4-6cm | G: Snow | H: 11-25cm
+Row 14: A: CB East | B: >80 to <=90 | C: East | D: <=3 | E: Wet Snow | F: 4-6cm | G: Snow | H: 11-25cm
+Row 17: B: Customers Out/PH to Repair | F: Damages
+Row 18: A: Region | B: Customers Out | C: PLT Person Hrs | D: Vegetation Person Hrs | E: Transmission Person Hrs | F: Feeders Off | G: Branch-Lines Off | H: Services | I: Conductor Spans | J: Transformers | K: Poles | L: Trees on Spans | M: Transmission Structures
+Row 19: A: West | B: 17166.08054377455 | C: 833.8580161515217 | D: 493.8840222783585 | E: 0 | F: 18.9982252634397 | G: 101.25446617199998 | H: 69.40045756672001 | I: 32.1269628296133 | J: 11.824674318431848 | K: 21.197102460574353 | L: 949.7624878825361 | M: 0
+Row 20: A: Metro | B: 19631.192037701996 | C: 498.2211950996452 | D: 251.4638135038859 | E: 0 | F: 9.077148493619202 | G: 49.577824443999994 | H: 81.39748456780498 | I: 14.226446767939999 | J: 4.7200640996717995 | K: 10.6757283609959 | L: 405.6108616443824 | M: 0
+...
+Row 53: A: BRT | B: 249.3919253525001 | C: 6.475240579164268 | D: 5.166149563908726 | E: 0 | F: 0.2636527940496 | G: 0.5220837720000003 | H: 0.4021415828499998 | I: 0.32511136401000007 | J: 0.08699733595635004 | K: 0.07063238208234998 | L: 4.691855682765102 | M: 0
+Row 54: A: DIG | B: 209.3027560435001 | C: 5.324900486010334 | D: 4.550934624613908 | E: 0 | F: 0.2050632842608 | G: 0.4060651560000003 | H: 0.3374982629899998 | I: 0.27745923033000003 | J: 0.06889968528750004 | K: 0.06027967194754999 | L: 4.004162298428301 | M: 0
+Row 55: A: KIN | B: 381.27996491475017 | C: 7.4040450075463795 | D: 5.161519804811377 | E: 0 | F: 0.292947548944 | G: 0.5800930800000004 | H: 0.6148095147149997 | I: 0.32474721015 | J: 0.10181842381375006 | K: 0.07055326748524998 | L: 4.686600383976501 | M: 0
+Row 56: A: CLA | B: 173.90841470175008 | C: 4.028142883364173 | D: 3.931811661543455 | E: 0 | F: 0.1171790195776 | G: 0.23203723200000018 | H: 0.2804252986949998 | I: 0.23110764615 | J: 0.06023363598245003 | K: 0.050209513945249994 | L: 3.335237838336501 | M: 0
+Row 57: A: COL | B: 860.2523075310003 | C: 17.942739542380316 | D: 10.498020303057839 | E: 0 | F: 0.8495478919376 | G: 1.6822699320000014 | H: 1.3871468537399991 | I: 0.7887832717500001 | J: 0.23508572620095014 | K: 0.17136786836124998 | L: 11.383352554592502 | M: 0
+
+================================================================================
+Workbook: 2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx
+Worksheet: Change Log
+Dimensions: 8 x 5
+Row 2: B: Change Log
+Row 4: B: Date | C: Name | D: Changes Made to this Application Document | E: Version
+Row 5: B: 2018-09-01 00:00:00 | C: Mike MacMillan | D: Updated scenario planning tool to reflect 4 regions | E: 2
+Row 6: B: 2018-09-20 00:00:00 | C: Mike MacMillan | D: Updated tool to add depot crew allocation optimizer, revised scenario plan | E: 3
+Row 7: B: 2018-10-10 00:00:00 | C: Mike MacMillan | D: Updated tool to add Restoration Target module and graphs. Draft scenario summary | E: 3.1
+Row 8: B: 2022-08-16 00:00:00 | C: Mike MacMillan | D: Updated tool to reflect new Damage Prediction Model alignment | E: 3.2
+
+================================================================================
+Workbook: Scenario Planning Model (2025.12.04 1400).xlsx
+Worksheet: Summary
+Dimensions: 14 x 11
+Row 3: H: Scenario Planning Model V3.2
+Row 8: C: Storm Date | I: 2025-12-05 00:00:00
+Row 10: C: Date and Time of Plan | I: 2025-12-04 15:00:00
+Row 12: C: Date and Time of Forecast | I: 2025-12-04 14:00:00
+Row 14: C: Responsible | I: Mike MacMillan
+
+================================================================================
+Workbook: Scenario Planning Model (2025.12.04 1400).xlsx
+Worksheet: Regional Scenarios
+Dimensions: 41 x 13
+Row 1: G: Scenario Planning Model V3.2
+Row 5: F: Restoration Difficulty Factor
+Row 6: F: 0.2
+Row 8: B: Scenario 1 | C: Crews | D: Customer Impact | E: Person-Hours  | F: First Customer Off | G: Start of Restoration | H: 95% of Cust. Restored | I: 100% of Cust. Restored | J: Event Duration (Days) | K: Min. # of Dx Crews | L: Restoration Rate
+(Cust/Day)
+Row 9: F: dd/mm/yyyy hh:mm  | G: dd/mm/yyyy hh:mm  | H: dd/mm/yyyy hh:mm  | I: dd/mm/yyyy hh:mm 
+Row 10: B: Metro | C: 27 | D: 7757.191486820267 | E: 148.456344053358 | F: 2025-12-04 23:00:00 | G: 2025-12-05 06:00:00 | H: 2025-12-05 09:32:04.829000 | I: 2025-12-05 11:39:19.727000 | J: 0.5273116572279832 | K: 5 | L: 14710.828748977276
+Row 11: B: Cape Breton | C: 32 | D: 7312.511368696134 | E: 288.94580166345713 | F: 2025-12-05 02:00:00 | G: 2025-12-05 06:00:00 | H: 2025-12-05 11:48:16.973000 | I: 2025-12-05 15:17:15.157000 | J: 0.5536476510314969 | K: 8 | L: 13207.87933457723
+Row 12: B: West | C: 26 | D: 3608.8257831279134 | E: 145.79474156455842 | F: 2025-12-04 23:00:00 | G: 2025-12-05 06:00:00 | H: 2025-12-05 09:36:17.334000 | I: 2025-12-05 11:46:03.735000 | J: 0.5319876692446996 | K: 5 | L: 6783.664343671006
+Row 13: B: Northeast | C: 26 | D: 9629.965987752812 | E: 345.5309764785102 | F: 2025-12-05 02:00:00 | G: 2025-12-05 06:00:00 | H: 2025-12-05 14:32:36.054000 | I: 2025-12-05 19:40:09.686000 | J: 0.7362232212981326 | K: 8 | L: 13080.225818975045
+Row 14: B: Scenario 1 Total | C: 111 | D: 28308.49462639712 | E: 928.7278637598838 | F: 2025-12-04 23:00:00 | G: 2025-12-05 06:00:00 | H: 2025-12-05 14:32:36.054000 | I: 2025-12-05 19:40:09.686000 | J: 0.8612232212981326 | K: 22 | L: 32870.10141659601
+Row 17: B: Scenario 2 | C: Crews | D: Customer Impact | E: Person-Hours  | F: First Customer Off | G: Start of Restoration | H: 95% of Cust. Restored | I: 100% of Cust. Restored | J: Event Duration (Days) | K: Min. # of Dx Crews | L: Restoration Rate
+(Cust/Day)
+Row 18: F: dd/mm/yyyy hh:mm  | G: dd/mm/yyyy hh:mm  | H: dd/mm/yyyy hh:mm  | I: dd/mm/yyyy hh:mm  | M: =IFERROR("(M)-"&MID(VLOOKUP("(M)*",#REF!,3,FALSE),SEARCH(":",VLOOKUP("(M)*",#REF!,3,FALSE),1)+2,20)&IF(MID(VLOOKUP("(M)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(M)*",#REF!,3,FALSE),1)+2,20)="","",", "&MID(VLOOKUP("(M)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(M)*",#REF!,3,FALSE),1)+2,20))&"  ","")&IFERROR("(N)-"&MID(VLOOKUP("(N)*",#REF!,3,FALSE),SEARCH(":",VLOOKUP("(N)*",#REF!,3,FALSE),1)+2,20)&IF(MID(VLOOKUP("(N)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(N)*",#REF!,3,FALSE),1)+2,20)="","",", "&MID(VLOOKUP("(N)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(N)*",#REF!,3,FALSE),1)+2,20)),"")
+Row 19: B: Metro | C: 27 | D: 7757.191486820267 | E: 148.456344053358 | F: 2025-12-04 23:00:00 | G: 2025-12-05 06:00:00 | H: 2025-12-05 09:32:04.829000 | I: 2025-12-05 11:39:19.727000 | J: 0.5273116572279832 | K: 5 | L: 14710.828748977276 | M: =IFERROR("(NE)-"&MID(VLOOKUP("(NE)*",#REF!,3,FALSE),SEARCH(":",VLOOKUP("(NE)*",#REF!,3,FALSE),1)+2,20)&IF(MID(VLOOKUP("(NE)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(NE)*",#REF!,3,FALSE),1)+2,20)="","",", "&MID(VLOOKUP("(NE)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(NE)*",#REF!,3,FALSE),1)+2,20))&"  ","")&IFERROR("(ES)-"&MID(VLOOKUP("(ES)*",#REF!,3,FALSE),SEARCH(":",VLOOKUP("(ES)*",#REF!,3,FALSE),1)+2,20)&IF(MID(VLOOKUP("(ES)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(ES)*",#REF!,3,FALSE),1)+2,20)="","",", "&MID(VLOOKUP("(ES)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(ES)*",#REF!,3,FALSE),1)+2,20))&"  ","")&IFERROR("(CBW)-"&MID(VLOOKUP("(CBW)*",#REF!,3,FALSE),SEARCH(":",VLOOKUP("(CBW)*",#REF!,3,FALSE),1)+2,20)&IF(MID(VLOOKUP("(CBW)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(CBW)*",#REF!,3,FALSE),1)+2,20)="","",", "&MID(VLOOKUP("(CBW)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(CBW)*",#REF!,3,FALSE),1)+2,20))&"  ","")&IFERROR("(CBE)-"&MID(VLOOKUP("(CBE)*",#REF!,3,FALSE),SEARCH(":",VLOOKUP("(CBE)*",#REF!,3,FALSE),1)+2,20)&IF(MID(VLOOKUP("(CBE)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(CBE)*",#REF!,3,FALSE),1)+2,20)="","",", "&MID(VLOOKUP("(CBE)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(CBE)*",#REF!,3,FALSE),1)+2,20))&"  ","")
+Row 20: B: Cape Breton | C: 32 | D: 7312.511368696134 | E: 288.94580166345713 | F: 2025-12-05 02:00:00 | G: 2025-12-05 12:00:00 | H: 2025-12-05 17:48:16.973000 | I: 2025-12-05 21:17:15.157000 | J: 0.8036476510314969 | K: 8 | L: 9099.151051222992 | M: =IFERROR("(SS)-"&MID(VLOOKUP("(SS)*",#REF!,3,FALSE),SEARCH(":",VLOOKUP("(SS)*",#REF!,3,FALSE),1)+2,20)&IF(MID(VLOOKUP("(SS)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(SS)*",#REF!,3,FALSE),1)+2,20)="","",", "&MID(VLOOKUP("(SS)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(SS)*",#REF!,3,FALSE),1)+2,20))&"  ","")&IFERROR("(V)-"&MID(VLOOKUP("(V)*",#REF!,3,FALSE),SEARCH(":",VLOOKUP("(V)*",#REF!,3,FALSE),1)+2,20)&IF(MID(VLOOKUP("(V)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(V)*",#REF!,3,FALSE),1)+2,20)="","",", "&MID(VLOOKUP("(V)*",#REF!,4,FALSE),SEARCH(":",VLOOKUP("(V)*",#REF!,3,FALSE),1)+2,20))&"  ","")
+Row 21: B: West | C: 26 | D: 3608.8257831279134 | E: 145.79474156455842 | F: 2025-12-04 23:00:00 | G: 2025-12-05 06:00:00 | H: 2025-12-05 09:36:17.334000 | I: 2025-12-05 11:46:03.735000 | J: 0.5319876692446996 | K: 5 | L: 6783.664343671006
+...
+Row 37: B: Metro | C: 27 | D: 7757.191486820267 | E: 148.456344053358 | F: 2025-12-04 23:00:00 | G: 2025-12-05 06:00:00 | H: 2025-12-05 09:32:04.829000 | I: 2025-12-05 11:39:19.727000 | J: 0.5273116572279832 | K: 5 | L: 14710.828748977276
+Row 38: B: Cape Breton | C: 32 | D: 7312.511368696134 | E: 288.94580166345713 | F: 2025-12-05 02:00:00 | G: 2025-12-05 06:00:00 | H: 2025-12-05 11:48:16.973000 | I: 2025-12-05 15:17:15.157000 | J: 0.5536476510314969 | K: 8 | L: 13207.87933457723
+Row 39: B: West | C: 26 | D: 3608.8257831279134 | E: 145.79474156455842 | F: 2025-12-04 23:00:00 | G: 2025-12-05 06:00:00 | H: 2025-12-05 09:36:17.334000 | I: 2025-12-05 11:46:03.735000 | J: 0.5319876692446996 | K: 5 | L: 6783.664343671006
+Row 40: B: Northeast | C: 26 | D: 9629.965987752812 | E: 345.5309764785102 | F: 2025-12-05 02:00:00 | G: 2025-12-05 06:00:00 | H: 2025-12-05 14:32:36.054000 | I: 2025-12-05 19:40:09.686000 | J: 0.7362232212981326 | K: 8 | L: 13080.225818975045
+Row 41: B: Scenario 4 Total | C: 111 | D: 28308.49462639712 | E: 928.7278637598838 | F: 2025-12-04 23:00:00 | G: 2025-12-05 06:00:00 | H: 2025-12-05 14:32:36.054000 | I: 2025-12-05 19:40:09.686000 | J: 0.8612232212981326 | K: 22 | L: 32870.10141659601
+
+================================================================================
+Workbook: Scenario Planning Model (2025.12.04 1400).xlsx
+Worksheet: Regional Crew Allocation
+Dimensions: 71 x 23
+Row 1: H: Scenario Planning Model V3.2
+Row 8: B: Crew Allocation
+Row 9: C: Scenario One | G: Scenario Two | K: Scenario Three | O: Scenario Four
+Row 10: C: Crew Days | D: # of Events | E: Crews | F: Days of Restoration | G: Crew Days | H: # of Events | I: Crews | J: Days of Restoration | K: Crew Days | L: # of Events | M: Crews | N: Days of Restoration | O: Crew Days | P: # of Events | Q: Crews
+Row 11: B: Provincial | C: 39.80262273256645 | D: 141 | E: 111 | F: 0.5695565546349068 | G: 39.80262273256645 | H: 141 | I: 111 | J: 0.5695565546349068 | K: 39.80262273256645 | L: 141 | M: 111 | N: 0.5695565546349068 | O: 39.80262273256645 | P: 141
+Row 12: B: Metro | C: 6.362414745143915 | D: 23 | E: 27 | F: 0.23564499056088573 | G: 6.362414745143915 | H: 23 | I: 27 | J: 0.23564499056088573 | K: 6.362414745143915 | L: 23 | M: 27 | N: 0.23564499056088573 | O: 6.362414745143915 | P: 23
+Row 13: B: Cape Breton | C: 12.38339149986245 | D: 44 | E: 32 | F: 0.38698098437070155 | G: 12.38339149986245 | H: 44 | I: 32 | J: 0.38698098437070155 | K: 12.38339149986245 | L: 44 | M: 32 | N: 0.38698098437070155 | O: 12.38339149986245 | P: 44
+Row 14: B: West | C: 6.248346067052504 | D: 22 | E: 26 | F: 0.24032100257894246 | G: 6.248346067052504 | H: 22 | I: 26 | J: 0.24032100257894246 | K: 6.248346067052504 | L: 22 | M: 26 | N: 0.24032100257894246 | O: 6.248346067052504 | P: 22
+Row 15: B: Northeast | C: 14.808470420507579 | D: 52 | E: 26 | F: 0.5695565546349068 | G: 14.808470420507579 | H: 52 | I: 26 | J: 0.5695565546349068 | K: 14.808470420507579 | L: 52 | M: 26 | N: 0.5695565546349068 | O: 14.808470420507579 | P: 52
+Row 17: C: Crew Hour per Event | D: 4 | F: % of storm duration where 95% of customers are restored
+Row 18: C: Estimated Hours per day | D: 14 | F: Scenario 1 | I: 0.625
+Row 19: C: Day Format | D: Day | F: Scenario 2 | I: 0.625
+Row 20: F: Scenario 3 | I: 0.625
+Row 21: F: Scenario 4 | I: 0.625
+
+================================================================================
+Workbook: Scenario Planning Model (2025.12.04 1400).xlsx
+Worksheet: Restoration Target
+Dimensions: 58 x 13
+Row 1: G: Scenario Planning Model V3.2
+Row 8: B: Start Date | D: 2019-10-18 06:00:00
+Row 11: B: Scenario 1
+Row 13: B: PLT Hours | C: 928.7278637598838
+Row 14: B: Customers Impacted | C: 28308.49462639712
+Row 15: B: Productive Hrs per Day | C: 14
+Row 16: B: 95% Restore Factor | C: 0.625
+Row 17: B: Date of Restoration | D: 2019-10-18 06:00:00 | E: 2019-10-19 06:00:00 | F: 2019-10-20 06:00:00 | G: 2019-10-21 06:00:00 | H: 2019-10-22 06:00:00 | I: 2019-10-23 06:00:00 | J: 2019-10-24 06:00:00 | K: 2019-10-25 06:00:00
+Row 18: B: Day of Restoration | D: Fri | E: Sat | F: Sun | G: Mon | H: Tue | I: Wed | J: Thu | K: Fri
+Row 19: B: Crews Required (95% Customers Restored) | D: 20.73053267321169 | E: 10.365266336605846 | F: 6.910177557737231 | G: 5.182633168302923 | H: 4.146106534642338 | I: 3.4550887788686153 | J: 2.96150466760167 | K: 2.5913165841514614
+Row 20: B: Crews Required (100% Customers Restored) | D: 33.168852277138704 | E: 16.584426138569352 | F: 11.056284092379569 | G: 8.292213069284676 | H: 6.633770455427741 | I: 5.528142046189784 | J: 4.738407468162672 | K: 4.146106534642338
+Row 21: B: # Days (95% Customers) | D: 1 | E: 2 | F: 3 | G: 4 | H: 5 | I: 6 | J: 7 | K: 8
+Row 23: B: Scenario 2
+Row 25: B: PLT Hours | C: 928.7278637598838
+Row 26: B: Customers Impacted | C: 28308.49462639712
+...
+Row 54: B: Date of Restoration | D: 2019-10-18 06:00:00 | E: 2019-10-19 06:00:00 | F: 2019-10-20 06:00:00 | G: 2019-10-21 06:00:00 | H: 2019-10-22 06:00:00 | I: 2019-10-23 06:00:00 | J: 2019-10-24 06:00:00 | K: 2019-10-25 06:00:00
+Row 55: B: Day of Restoration | D: Fri | E: Sat | F: Sun | G: Mon | H: Tue | I: Wed | J: Thu | K: Fri
+Row 56: B: Crews Required (95% Customers Restored) | D: 20.73053267321169 | E: 10.365266336605846 | F: 6.910177557737231 | G: 5.182633168302923 | H: 4.146106534642338 | I: 3.4550887788686153 | J: 2.96150466760167 | K: 2.5913165841514614
+Row 57: B: Crews Required (100% Customers Restored) | D: 33.168852277138704 | E: 16.584426138569352 | F: 11.056284092379569 | G: 8.292213069284676 | H: 6.633770455427741 | I: 5.528142046189784 | J: 4.738407468162672 | K: 4.146106534642338
+Row 58: B: # Days (95% Customers) | D: 1 | E: 2 | F: 3 | G: 4 | H: 5 | I: 6 | J: 7 | K: 8
+
+================================================================================
+Workbook: Scenario Planning Model (2025.12.04 1400).xlsx
+Worksheet: Restoration Target Graphs
+Dimensions: 1 x 1
+
+================================================================================
+Workbook: Scenario Planning Model (2025.12.04 1400).xlsx
+Worksheet: Depot Breakdown
+Dimensions: 168 x 12
+Row 1: E: Scenario Planning Model V3.2
+Row 8: B: Scenario 1 | D: Damage Prediction
+Row 9: B: Region | C: Depot | D: Customers Out  | E: Line-Crew PersonHours  | F: Tree-Crew PersonHours  | G: Transmission-Crew PersonHours  | H: Feeders Off  | I: PLT Crew Hours | J: Tree Crew Hours | K: Tx Crew Hours | L: Total Crew Hours
+Row 10: B: Cape Breton | C: SYD | D: 4505.1585551017515 | H: 3.9983915036567996 | I: 128.81879302803392 | J: 61.422926121149935 | K: 0 | L: 190.24171914918387
+Row 11: B: Cape Breton | C: PHA | D: 485.5452028345 | H: 0.7544134912559999 | I: 27.411759158099663 | J: 21.72267764777439 | K: 0 | L: 49.13443680587405
+Row 12: B: Cape Breton | C: RIB | D: 539.560830690125 | H: 0.45264809475359996 | I: 24.581350513773074 | J: 23.05366971873634 | K: 0 | L: 47.63502023250942
+Row 13: B: Cape Breton | C: BAD | D: 374.70683575437505 | H: 0.6789721421303999 | I: 24.795353573806416 | J: 20.73923688592901 | K: 0 | L: 45.534590459735426
+Row 14: B: Cape Breton | C: ING | D: 373.05894785017637 | H: 0.5586181532770501 | I: 25.15556457034529 | J: 22.0724648674055 | K: 0 | L: 47.22802943775079
+Row 15: B: Cape Breton | C: CHC | D: 527.2534907799915 | H: 0.635857006242 | I: 29.855402411099004 | J: 23.887562594546605 | K: 0 | L: 53.74296500564561
+Row 16: B: Cape Breton | C: MAB | D: 507.22750568521485 | H: 0.317928503121 | I: 28.327578408299733 | J: 28.692979369083485 | K: 0 | L: 57.02055777738322
+Row 17: B: Northeast | C: GOS | D: 302.31831893849517 | H: 0.1919335192962 | I: 15.320134502183201 | J: 16.40053747500796 | K: 0 | L: 31.720671977191163
+Row 18: B: Northeast | C: GUY | D: 225.94898392973738 | H: 0.4478448783578 | I: 14.57397284060741 | J: 11.390158308782361 | K: 0 | L: 25.96413114938977
+Row 19: B: Metro | C: DAR | D: 2217.2404818323785 | H: 1.2814440263547997 | I: 43.65461255374291 | J: 16.27574726146638 | K: 0 | L: 59.930359815209286
+Row 20: B: Metro | C: HFX | D: 2896.7502014611914 | H: 1.2814440263547997 | I: 43.058095932366214 | J: 10.36655516274185 | K: 0 | L: 53.42465109510806
+Row 21: B: Metro | C: SAC | D: 1418.156519449026 | H: 0.5753422159143999 | I: 29.879506721548687 | J: 16.112431352726468 | K: 0 | L: 45.991938074275154
+...
+Row 163: B: Total | D: 28308.49462639712 | H: 20.25570006063945 | I: 928.7278637598836 | J: 586.4576985504241 | K: 0 | L: 1515.1855623103074
+Row 165: C: Cape Breton | D: 7312.511368696134 | E: 0 | F: 0 | G: 0 | H: 7.396828894436849 | I: 288.94580166345713 | J: 201.59151720462526 | K: 0 | L: 490.5373188680824
+Row 166: C: Metro | D: 8052.185238452677 | E: 0 | F: 0 | G: 0 | H: 3.818180160159199 | I: 158.9925374304679 | J: 73.70542606360999 | K: 0 | L: 232.6979634940779
+Row 167: C: Northeast | D: 9629.965987752812 | E: 0 | F: 0 | G: 0 | H: 5.895135779325001 | I: 345.5309764785102 | J: 229.11197005023905 | K: 0 | L: 574.6429465287492
+Row 168: C: West | D: 3313.832031495502 | E: 0 | F: 0 | G: 0 | H: 3.1455552267183995 | I: 135.2585481874485 | J: 82.0487852319497 | K: 0 | L: 217.30733341939822
+
+================================================================================
+Workbook: Scenario Planning Model (2025.12.04 1400).xlsx
+Worksheet: Depot Allocation
+Dimensions: 169 x 27
+Row 1: E: Scenario Planning Model V3.2
+Row 8: B: Scenario 1 | D: Damage Prediction | N: PLT Crews | U: Tree Crews
+Row 9: B: Region | C: Depot | D: Customers Out  | E: Line-Crew PersonHours  | F: Tree-Crew PersonHours  | G: Transmission-Crew PersonHours  | H: Feeders Off  | I: PLT Crew Hours | J: Tree Crew Hours | K: Tx Crew Hours | L: Total Crew Hours | N: NSPI Day | O: NSPI Night | P: External Crews | Q: Total Crews
+Row 10: B: Cape Breton | C: SYD | D: 4505.1585551017515 | H: 3.9983915036567996 | I: 128.81879302803392 | J: 61.422926121149935 | K: 0 | L: 190.24171914918387 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+Row 11: B: Cape Breton | C: PHA | D: 485.5452028345 | H: 0.7544134912559999 | I: 27.411759158099663 | J: 21.72267764777439 | K: 0 | L: 49.13443680587405 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+Row 12: B: Cape Breton | C: RIB | D: 539.560830690125 | H: 0.45264809475359996 | I: 24.581350513773074 | J: 23.05366971873634 | K: 0 | L: 47.63502023250942 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+Row 13: B: Cape Breton | C: BAD | D: 374.70683575437505 | H: 0.6789721421303999 | I: 24.795353573806416 | J: 20.73923688592901 | K: 0 | L: 45.534590459735426 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+Row 14: B: Cape Breton | C: ING | D: 373.05894785017637 | H: 0.5586181532770501 | I: 25.15556457034529 | J: 22.0724648674055 | K: 0 | L: 47.22802943775079 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+Row 15: B: Cape Breton | C: CHC | D: 527.2534907799915 | H: 0.635857006242 | I: 29.855402411099004 | J: 23.887562594546605 | K: 0 | L: 53.74296500564561 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+Row 16: B: Cape Breton | C: MAB | D: 507.22750568521485 | H: 0.317928503121 | I: 28.327578408299733 | J: 28.692979369083485 | K: 0 | L: 57.02055777738322 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+Row 17: B: Northeast | C: GOS | D: 302.31831893849517 | H: 0.1919335192962 | I: 15.320134502183201 | J: 16.40053747500796 | K: 0 | L: 31.720671977191163 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+Row 18: B: Northeast | C: GUY | D: 225.94898392973738 | H: 0.4478448783578 | I: 14.57397284060741 | J: 11.390158308782361 | K: 0 | L: 25.96413114938977 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+Row 19: B: Metro | C: DAR | D: 2217.2404818323785 | H: 1.2814440263547997 | I: 43.65461255374291 | J: 16.27574726146638 | K: 0 | L: 59.930359815209286 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+Row 20: B: Metro | C: HFX | D: 2896.7502014611914 | H: 1.2814440263547997 | I: 43.058095932366214 | J: 10.36655516274185 | K: 0 | L: 53.42465109510806 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+Row 21: B: Metro | C: SAC | D: 1418.156519449026 | H: 0.5753422159143999 | I: 29.879506721548687 | J: 16.112431352726468 | K: 0 | L: 45.991938074275154 | Q: 0 | R: 0 | S: 0 | V: 0 | W: 0
+...
+Row 165: C: Cape Breton | D: 7312.511368696134 | E: 0 | F: 0 | G: 0 | H: 7.396828894436849 | I: 288.94580166345713 | J: 201.59151720462526 | K: 0 | L: 490.5373188680824 | N: 0 | O: 0 | P: 0 | Q: 0 | R: 0
+Row 166: C: Metro | D: 8052.185238452677 | E: 0 | F: 0 | G: 0 | H: 3.818180160159199 | I: 158.9925374304679 | J: 73.70542606360999 | K: 0 | L: 232.6979634940779 | N: 0 | O: 0 | P: 0 | Q: 0 | R: 0
+Row 167: C: Northeast | D: 9629.965987752812 | E: 0 | F: 0 | G: 0 | H: 5.895135779325001 | I: 345.5309764785102 | J: 229.11197005023905 | K: 0 | L: 574.6429465287492 | N: 0 | O: 0 | P: 0 | Q: 0 | R: 0
+Row 168: C: West | D: 3313.832031495502 | E: 0 | F: 0 | G: 0 | H: 3.1455552267183995 | I: 135.2585481874485 | J: 82.0487852319497 | K: 0 | L: 217.30733341939822 | N: 0 | O: 0 | P: 0 | Q: 0 | R: 0
+Row 169: N: Available External Crews | P: 0 | Q: True | U: Available External Crews | V: 0 | W: True
+
+================================================================================
+Workbook: Scenario Planning Model (2025.12.04 1400).xlsx
+Worksheet: Scenario 1
+Dimensions: 57 x 15
+Row 1: M: 2025-12-04 14:30:43
+Row 4: I: 2025-007 Dec 5 Wind & Mixed Prec - Expected
+Row 6: A: Region | B: Wind Speed (kmh) | C: Wind Direction | D: Wind Duration | E: Weather Type 1 | F: Severity 1 | G: Weather Type 2 | H: Severity 2 | J: Ground Soft/Normal/Hard or Frozen | K: Foliage / Season
+Row 7: A: Valley | B: >70 to <=80 | C: North | D: <=3 | E: Wet Snow | F: 2-3cm | G: Snow | H: 1-10cm | J: S | K: W
+Row 8: A: South Shore | B: >70 to <=80 | C: North | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 9: A: Northern | B: >60 to <=70 | C: West | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 10: A: North Eastern | B: >70 to <=80 | C: West | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 11: A: Halifax | B: >70 to <=80 | C: North | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 12: A: Eastern Shore | B: >70 to <=80 | C: West | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 13: A: CB West | B: >100 to <=110 | C: West | D: <=3 | E: Wet Snow | F: 2-3cm | G: Snow | H: 11-25cm
+Row 14: A: CB East | B: >80 to <=90 | C: West | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 17: B: Customers Out/PH to Repair | F: Damages
+Row 18: A: Region | B: Customers Out | C: PLT Person Hrs | D: Vegetation Person Hrs | E: Transmission Person Hrs | F: Feeders Off | G: Branch-Lines Off | H: Services | I: Conductor Spans | J: Transformers | K: Poles | L: Trees on Spans | M: Transmission Structures
+Row 19: A: West | B: 3608.8257831279134 | C: 145.79474156455842 | D: 89.60436626694123 | E: 0 | F: 3.328618659054799 | G: 12.143697901499998 | H: 15.101177291405 | I: 11.287505148966252 | J: 2.0747405050795993 | K: 1.2748596323363999 | L: 94.2826127269746 | M: 0
+Row 20: A: Metro | B: 7757.191486820267 | C: 148.456344053358 | D: 66.14984502861846 | E: 0 | F: 3.6351167278227994 | G: 13.318229191499997 | H: 26.316335269769993 | I: 7.55726300111 | J: 2.1367930673231994 | K: 0.6477154916953998 | L: 76.4145822637006 | M: 0
+...
+Row 53: A: BRT | B: 215.32280989895196 | C: 10.263930083324244 | D: 6.50468099265455 | E: 0 | F: 0.2072765587392 | G: 0.7451184059999997 | H: 1.1018252882000001 | I: 0.5531640089637502 | J: 0.13617671035619996 | K: 0.13624230224380002 | L: 6.2577531746932005 | M: 0
+Row 54: A: DIG | B: 180.71017129837273 | C: 8.539004078750093 | D: 5.730065996994151 | E: 0 | F: 0.1612151012416 | G: 0.5795365379999998 | H: 0.9247094474800002 | I: 0.4720858055537501 | J: 0.10784850344999997 | K: 0.11627303288540002 | L: 5.3405434926356 | M: 0
+Row 55: A: KIN | B: 329.1937912086648 | C: 12.046507507717498 | D: 6.498851679037408 | E: 0 | F: 0.230307287488 | G: 0.8279093399999997 | H: 1.68451286718 | I: 0.5525444157062501 | J: 0.15937612176499993 | K: 0.136089698657 | L: 6.250743930398 | M: 0
+Row 56: A: CLA | B: 150.15100615517036 | C: 6.731017043665897 | D: 4.950530422156216 | E: 0 | F: 0.09212291499519999 | G: 0.3311637359999999 | H: 0.7683355781400001 | I: 0.3932204352062501 | J: 0.09428355834939997 | K: 0.09684877633700001 | L: 4.448366825918 | M: 0
+Row 57: A: COL | B: 742.7343279772126 | C: 28.04794705368559 | D: 13.218020942106886 | E: 0 | F: 0.6678911337152 | G: 2.400937085999999 | H: 3.8006352664800005 | I: 1.3420832524062505 | J: 0.36797909377139987 | K: 0.33055026926500003 | L: 15.182523803710001 | M: 0
+
+================================================================================
+Workbook: Scenario Planning Model (2025.12.04 1400).xlsx
+Worksheet: Scenario 2
+Dimensions: 57 x 15
+Row 1: M: 2025-12-04 14:30:43
+Row 4: I: 2025-007 Dec 5 Wind & Mixed Prec - Expected
+Row 6: A: Region | B: Wind Speed (kmh) | C: Wind Direction | D: Wind Duration | E: Weather Type 1 | F: Severity 1 | G: Weather Type 2 | H: Severity 2 | J: Ground Soft/Normal/Hard or Frozen | K: Foliage / Season
+Row 7: A: Valley | B: >70 to <=80 | C: North | D: <=3 | E: Wet Snow | F: 2-3cm | G: Snow | H: 1-10cm | J: S | K: W
+Row 8: A: South Shore | B: >70 to <=80 | C: North | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 9: A: Northern | B: >60 to <=70 | C: West | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 10: A: North Eastern | B: >70 to <=80 | C: West | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 11: A: Halifax | B: >70 to <=80 | C: North | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 12: A: Eastern Shore | B: >70 to <=80 | C: West | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 13: A: CB West | B: >100 to <=110 | C: West | D: <=3 | E: Wet Snow | F: 2-3cm | G: Snow | H: 11-25cm
+Row 14: A: CB East | B: >80 to <=90 | C: West | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 17: B: Customers Out/PH to Repair | F: Damages
+Row 18: A: Region | B: Customers Out | C: PLT Person Hrs | D: Vegetation Person Hrs | E: Transmission Person Hrs | F: Feeders Off | G: Branch-Lines Off | H: Services | I: Conductor Spans | J: Transformers | K: Poles | L: Trees on Spans | M: Transmission Structures
+Row 19: A: West | B: 3608.8257831279134 | C: 145.79474156455842 | D: 89.60436626694123 | E: 0 | F: 3.328618659054799 | G: 12.143697901499998 | H: 15.101177291405 | I: 11.287505148966252 | J: 2.0747405050795993 | K: 1.2748596323363999 | L: 94.2826127269746 | M: 0
+Row 20: A: Metro | B: 7757.191486820267 | C: 148.456344053358 | D: 66.14984502861846 | E: 0 | F: 3.6351167278227994 | G: 13.318229191499997 | H: 26.316335269769993 | I: 7.55726300111 | J: 2.1367930673231994 | K: 0.6477154916953998 | L: 76.4145822637006 | M: 0
+...
+Row 53: A: BRT | B: 215.32280989895196 | C: 10.263930083324244 | D: 6.50468099265455 | E: 0 | F: 0.2072765587392 | G: 0.7451184059999997 | H: 1.1018252882000001 | I: 0.5531640089637502 | J: 0.13617671035619996 | K: 0.13624230224380002 | L: 6.2577531746932005 | M: 0
+Row 54: A: DIG | B: 180.71017129837273 | C: 8.539004078750093 | D: 5.730065996994151 | E: 0 | F: 0.1612151012416 | G: 0.5795365379999998 | H: 0.9247094474800002 | I: 0.4720858055537501 | J: 0.10784850344999997 | K: 0.11627303288540002 | L: 5.3405434926356 | M: 0
+Row 55: A: KIN | B: 329.1937912086648 | C: 12.046507507717498 | D: 6.498851679037408 | E: 0 | F: 0.230307287488 | G: 0.8279093399999997 | H: 1.68451286718 | I: 0.5525444157062501 | J: 0.15937612176499993 | K: 0.136089698657 | L: 6.250743930398 | M: 0
+Row 56: A: CLA | B: 150.15100615517036 | C: 6.731017043665897 | D: 4.950530422156216 | E: 0 | F: 0.09212291499519999 | G: 0.3311637359999999 | H: 0.7683355781400001 | I: 0.3932204352062501 | J: 0.09428355834939997 | K: 0.09684877633700001 | L: 4.448366825918 | M: 0
+Row 57: A: COL | B: 742.7343279772126 | C: 28.04794705368559 | D: 13.218020942106886 | E: 0 | F: 0.6678911337152 | G: 2.400937085999999 | H: 3.8006352664800005 | I: 1.3420832524062505 | J: 0.36797909377139987 | K: 0.33055026926500003 | L: 15.182523803710001 | M: 0
+
+================================================================================
+Workbook: Scenario Planning Model (2025.12.04 1400).xlsx
+Worksheet: Scenario 3
+Dimensions: 57 x 15
+Row 1: M: 2025-12-04 14:30:43
+Row 4: I: 2025-007 Dec 5 Wind & Mixed Prec - Expected
+Row 6: A: Region | B: Wind Speed (kmh) | C: Wind Direction | D: Wind Duration | E: Weather Type 1 | F: Severity 1 | G: Weather Type 2 | H: Severity 2 | J: Ground Soft/Normal/Hard or Frozen | K: Foliage / Season
+Row 7: A: Valley | B: >70 to <=80 | C: North | D: <=3 | E: Wet Snow | F: 2-3cm | G: Snow | H: 1-10cm | J: S | K: W
+Row 8: A: South Shore | B: >70 to <=80 | C: North | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 9: A: Northern | B: >60 to <=70 | C: West | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 10: A: North Eastern | B: >70 to <=80 | C: West | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 11: A: Halifax | B: >70 to <=80 | C: North | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 12: A: Eastern Shore | B: >70 to <=80 | C: West | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 13: A: CB West | B: >100 to <=110 | C: West | D: <=3 | E: Wet Snow | F: 2-3cm | G: Snow | H: 11-25cm
+Row 14: A: CB East | B: >80 to <=90 | C: West | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 17: B: Customers Out/PH to Repair | F: Damages
+Row 18: A: Region | B: Customers Out | C: PLT Person Hrs | D: Vegetation Person Hrs | E: Transmission Person Hrs | F: Feeders Off | G: Branch-Lines Off | H: Services | I: Conductor Spans | J: Transformers | K: Poles | L: Trees on Spans | M: Transmission Structures
+Row 19: A: West | B: 3608.8257831279134 | C: 145.79474156455842 | D: 89.60436626694123 | E: 0 | F: 3.328618659054799 | G: 12.143697901499998 | H: 15.101177291405 | I: 11.287505148966252 | J: 2.0747405050795993 | K: 1.2748596323363999 | L: 94.2826127269746 | M: 0
+Row 20: A: Metro | B: 7757.191486820267 | C: 148.456344053358 | D: 66.14984502861846 | E: 0 | F: 3.6351167278227994 | G: 13.318229191499997 | H: 26.316335269769993 | I: 7.55726300111 | J: 2.1367930673231994 | K: 0.6477154916953998 | L: 76.4145822637006 | M: 0
+...
+Row 53: A: BRT | B: 215.32280989895196 | C: 10.263930083324244 | D: 6.50468099265455 | E: 0 | F: 0.2072765587392 | G: 0.7451184059999997 | H: 1.1018252882000001 | I: 0.5531640089637502 | J: 0.13617671035619996 | K: 0.13624230224380002 | L: 6.2577531746932005 | M: 0
+Row 54: A: DIG | B: 180.71017129837273 | C: 8.539004078750093 | D: 5.730065996994151 | E: 0 | F: 0.1612151012416 | G: 0.5795365379999998 | H: 0.9247094474800002 | I: 0.4720858055537501 | J: 0.10784850344999997 | K: 0.11627303288540002 | L: 5.3405434926356 | M: 0
+Row 55: A: KIN | B: 329.1937912086648 | C: 12.046507507717498 | D: 6.498851679037408 | E: 0 | F: 0.230307287488 | G: 0.8279093399999997 | H: 1.68451286718 | I: 0.5525444157062501 | J: 0.15937612176499993 | K: 0.136089698657 | L: 6.250743930398 | M: 0
+Row 56: A: CLA | B: 150.15100615517036 | C: 6.731017043665897 | D: 4.950530422156216 | E: 0 | F: 0.09212291499519999 | G: 0.3311637359999999 | H: 0.7683355781400001 | I: 0.3932204352062501 | J: 0.09428355834939997 | K: 0.09684877633700001 | L: 4.448366825918 | M: 0
+Row 57: A: COL | B: 742.7343279772126 | C: 28.04794705368559 | D: 13.218020942106886 | E: 0 | F: 0.6678911337152 | G: 2.400937085999999 | H: 3.8006352664800005 | I: 1.3420832524062505 | J: 0.36797909377139987 | K: 0.33055026926500003 | L: 15.182523803710001 | M: 0
+
+================================================================================
+Workbook: Scenario Planning Model (2025.12.04 1400).xlsx
+Worksheet: Scenario 4
+Dimensions: 57 x 15
+Row 1: M: 2025-12-04 14:30:43
+Row 4: I: 2025-007 Dec 5 Wind & Mixed Prec - Expected
+Row 6: A: Region | B: Wind Speed (kmh) | C: Wind Direction | D: Wind Duration | E: Weather Type 1 | F: Severity 1 | G: Weather Type 2 | H: Severity 2 | J: Ground Soft/Normal/Hard or Frozen | K: Foliage / Season
+Row 7: A: Valley | B: >70 to <=80 | C: North | D: <=3 | E: Wet Snow | F: 2-3cm | G: Snow | H: 1-10cm | J: S | K: W
+Row 8: A: South Shore | B: >70 to <=80 | C: North | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 9: A: Northern | B: >60 to <=70 | C: West | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 10: A: North Eastern | B: >70 to <=80 | C: West | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 11: A: Halifax | B: >70 to <=80 | C: North | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 12: A: Eastern Shore | B: >70 to <=80 | C: West | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 13: A: CB West | B: >100 to <=110 | C: West | D: <=3 | E: Wet Snow | F: 2-3cm | G: Snow | H: 11-25cm
+Row 14: A: CB East | B: >80 to <=90 | C: West | D: <=3 | E: Wet Snow | F: 1cm | G: Snow | H: 1-10cm
+Row 17: B: Customers Out/PH to Repair | F: Damages
+Row 18: A: Region | B: Customers Out | C: PLT Person Hrs | D: Vegetation Person Hrs | E: Transmission Person Hrs | F: Feeders Off | G: Branch-Lines Off | H: Services | I: Conductor Spans | J: Transformers | K: Poles | L: Trees on Spans | M: Transmission Structures
+Row 19: A: West | B: 3608.8257831279134 | C: 145.79474156455842 | D: 89.60436626694123 | E: 0 | F: 3.328618659054799 | G: 12.143697901499998 | H: 15.101177291405 | I: 11.287505148966252 | J: 2.0747405050795993 | K: 1.2748596323363999 | L: 94.2826127269746 | M: 0
+Row 20: A: Metro | B: 7757.191486820267 | C: 148.456344053358 | D: 66.14984502861846 | E: 0 | F: 3.6351167278227994 | G: 13.318229191499997 | H: 26.316335269769993 | I: 7.55726300111 | J: 2.1367930673231994 | K: 0.6477154916953998 | L: 76.4145822637006 | M: 0
+...
+Row 53: A: BRT | B: 215.32280989895196 | C: 10.263930083324244 | D: 6.50468099265455 | E: 0 | F: 0.2072765587392 | G: 0.7451184059999997 | H: 1.1018252882000001 | I: 0.5531640089637502 | J: 0.13617671035619996 | K: 0.13624230224380002 | L: 6.2577531746932005 | M: 0
+Row 54: A: DIG | B: 180.71017129837273 | C: 8.539004078750093 | D: 5.730065996994151 | E: 0 | F: 0.1612151012416 | G: 0.5795365379999998 | H: 0.9247094474800002 | I: 0.4720858055537501 | J: 0.10784850344999997 | K: 0.11627303288540002 | L: 5.3405434926356 | M: 0
+Row 55: A: KIN | B: 329.1937912086648 | C: 12.046507507717498 | D: 6.498851679037408 | E: 0 | F: 0.230307287488 | G: 0.8279093399999997 | H: 1.68451286718 | I: 0.5525444157062501 | J: 0.15937612176499993 | K: 0.136089698657 | L: 6.250743930398 | M: 0
+Row 56: A: CLA | B: 150.15100615517036 | C: 6.731017043665897 | D: 4.950530422156216 | E: 0 | F: 0.09212291499519999 | G: 0.3311637359999999 | H: 0.7683355781400001 | I: 0.3932204352062501 | J: 0.09428355834939997 | K: 0.09684877633700001 | L: 4.448366825918 | M: 0
+Row 57: A: COL | B: 742.7343279772126 | C: 28.04794705368559 | D: 13.218020942106886 | E: 0 | F: 0.6678911337152 | G: 2.400937085999999 | H: 3.8006352664800005 | I: 1.3420832524062505 | J: 0.36797909377139987 | K: 0.33055026926500003 | L: 15.182523803710001 | M: 0
+
+================================================================================
+Workbook: Scenario Planning Model (2025.12.04 1400).xlsx
+Worksheet: Change Log
+Dimensions: 8 x 5
+Row 2: B: Change Log
+Row 4: B: Date | C: Name | D: Changes Made to this Application Document | E: Version
+Row 5: B: 2018-09-01 00:00:00 | C: Mike MacMillan | D: Updated scenario planning tool to reflect 4 regions | E: 2
+Row 6: B: 2018-09-20 00:00:00 | C: Mike MacMillan | D: Updated tool to add depot crew allocation optimizer, revised scenario plan | E: 3
+Row 7: B: 2018-10-10 00:00:00 | C: Mike MacMillan | D: Updated tool to add Restoration Target module and graphs. Draft scenario summary | E: 3.1
+Row 8: B: 2022-08-16 00:00:00 | C: Mike MacMillan | D: Updated tool to reflect new Damage Prediction Model alignment | E: 3.2
+
+================================================================================
+Workbook: 26-01-19 1046 2026-003 - Max Case WS Jan 19.xlsx
+Worksheet: Summary Report
+Dimensions: 57 x 15
+Row 1: M: 2026-01-19 10:47:04
+Row 4: I: 2026-003 - Expected
+Row 6: A: Region | B: Wind Speed (kmh) | C: Wind Direction | D: Wind Duration | E: Weather Type 1 | F: Severity 1 | G: Weather Type 2 | H: Severity 2 | J: Ground Soft/Normal/Hard or Frozen | K: Foliage / Season
+Row 7: A: Valley | B: >35 to <=50 | C: North | E: Wet Snow | F: >15cm | J: N | K: W
+Row 8: A: South Shore | B: >35 to <=50 | C: North | E: Wet Snow | F: >15cm
+Row 9: A: Northern | B: >35 to <=50 | C: North | E: Wet Snow | F: >15cm
+Row 10: A: North Eastern | B: >50 to <=60 | C: North | E: Wet Snow | F: >15cm
+Row 11: A: Halifax | B: >50 to <=60 | C: North | E: Wet Snow | F: >15cm
+Row 12: A: Eastern Shore | B: >50 to <=60 | C: North | E: Wet Snow | F: >15cm
+Row 13: A: CB West | B: >50 to <=60 | C: North | E: Wet Snow | F: >15cm
+Row 14: A: CB East | B: >50 to <=60 | C: North | E: Wet Snow | F: >15cm
+Row 17: B: Customers Out/PH to Repair | F: Damages
+Row 18: A: Region | B: Customers Out | C: PLT Person Hrs | D: Vegetation Person Hrs | E: Transmission Person Hrs | F: Feeders Off | G: Branch-Lines Off | H: Services | I: Conductor Spans | J: Transformers | K: Poles | L: Trees on Spans | M: Transmission Structures
+Row 19: A: West | B: 88031.83893966876 | C: 6378.188184485984 | D: 3016.0742826756136 | E: 0 | F: 31.7375 | G: 936.207808225 | H: 516.672547097 | I: 1137.7098534375 | J: 34.67375694653499 | K: 151.51906294999998 | L: 7643.45659374856 | M: 0
+Row 20: A: Metro | B: 152962.93440791554 | C: 3632.0715580053798 | D: 1357.6628082996497 | E: 0 | F: 21.71875 | G: 600.0810885912499 | H: 593.9737703591999 | I: 480.51285385027404 | J: 17.798228564291996 | K: 63.562499 | L: 3338.1442968706 | M: 0
+...
+Row 53: A: BRT | B: 5266.68752290625 | C: 396.1723422582062 | D: 208.26392159386577 | E: 0 | F: 1.828125 | G: 53.163003825 | H: 28.246726165 | I: 70.4826421875 | J: 2.135721991485 | K: 9.377374750000001 | L: 476.59938599864006 | M: 0
+Row 54: A: DIG | B: 4420.07980894375 | C: 333.0096508447633 | D: 183.46265049328053 | E: 0 | F: 1.421875 | G: 41.349002975 | H: 23.706130931 | I: 60.1518796875 | J: 1.69143769125 | K: 8.00291675 | L: 406.74339150712007 | M: 0
+Row 55: A: KIN | B: 8051.914395834375 | C: 432.96782847774335 | D: 208.07728127814886 | E: 0 | F: 2.03125 | G: 59.07000425 | H: 43.1846810835 | I: 70.4036953125 | J: 2.499569032625 | K: 9.36687125 | L: 476.06555197960006 | M: 0
+Row 56: A: CLA | B: 3672.618014971875 | C: 262.3497717555852 | D: 158.50383452351804 | E: 0 | F: 0.8125 | G: 23.6280017 | H: 19.697283145500002 | I: 50.1030703125 | J: 1.478692417195 | K: 6.66597125 | L: 338.7939470836001 | M: 0
+Row 57: A: COL | B: 18166.9077225375 | C: 1020.1940991801368 | D: 423.2085908934938 | E: 0 | F: 5.890625 | G: 171.303012325 | H: 97.434234606 | I: 171.0045703125 | J: 5.771185402545 | K: 22.75133125 | L: 1156.3226162420003 | M: 0
+
+================================================================================
+Workbook: 26-01-19 1049 2026-003 - Half and Half WS Jan 19.xlsx
+Worksheet: Summary Report
+Dimensions: 57 x 15
+Row 1: M: 2026-01-19 10:49:36
+Row 4: I: 2026-003 - Expected
+Row 6: A: Region | B: Wind Speed (kmh) | C: Wind Direction | D: Wind Duration | E: Weather Type 1 | F: Severity 1 | G: Weather Type 2 | H: Severity 2 | J: Ground Soft/Normal/Hard or Frozen | K: Foliage / Season
+Row 7: A: Valley | B: >35 to <=50 | C: North | E: Wet Snow | F: 7-10cm | G: Snow | H: 1-10cm | J: N | K: W
+Row 8: A: South Shore | B: >35 to <=50 | C: North | E: Wet Snow | F: 7-10cm | G: Snow | H: 1-10cm
+Row 9: A: Northern | B: >35 to <=50 | C: North | E: Wet Snow | F: 7-10cm | G: Snow | H: 1-10cm
+Row 10: A: North Eastern | B: >50 to <=60 | C: North | E: Wet Snow | F: 7-10cm | G: Snow | H: 1-10cm
+Row 11: A: Halifax | B: >50 to <=60 | C: North | E: Wet Snow | F: 7-10cm | G: Snow | H: 1-10cm
+Row 12: A: Eastern Shore | B: >50 to <=60 | C: North | E: Wet Snow | F: 7-10cm | G: Snow | H: 1-10cm
+Row 13: A: CB West | B: >50 to <=60 | C: North | E: Wet Snow | F: 7-10cm | G: Snow | H: 1-10cm
+Row 14: A: CB East | B: >50 to <=60 | C: North | E: Wet Snow | F: 7-10cm | G: Snow | H: 1-10cm
+Row 17: B: Customers Out/PH to Repair | F: Damages
+Row 18: A: Region | B: Customers Out | C: PLT Person Hrs | D: Vegetation Person Hrs | E: Transmission Person Hrs | F: Feeders Off | G: Branch-Lines Off | H: Services | I: Conductor Spans | J: Transformers | K: Poles | L: Trees on Spans | M: Transmission Structures
+Row 19: A: West | B: 7833.308688988749 | C: 648.8033913158442 | D: 476.06098093637905 | E: 0 | F: 6.1335 | G: 61.576076099999995 | H: 53.63981303450001 | I: 24.063207253999998 | J: 5.264369231284999 | K: 22.724415291375 | L: 760.796084461185 | M: 0
+Row 20: A: Metro | B: 9651.115377168046 | C: 386.5125745358787 | D: 210.3488139843373 | E: 0 | F: 3.64875 | G: 36.26235596625 | H: 67.51684548419999 | I: 11.177302002723998 | J: 2.8023030592919995 | K: 9.5262787275 | L: 324.48176004555 | M: 0
+...
+Row 53: A: BRT | B: 432.6883541312499 | C: 39.8647061722723 | D: 32.70707004708445 | E: 0 | F: 0.34312500000000007 | G: 3.4267549500000003 | H: 2.9216317899999997 | I: 1.4999506193499998 | J: 0.32389022211 | K: 1.406207806875 | L: 47.118122561115 | M: 0
+Row 54: A: DIG | B: 363.13471215874995 | C: 33.466424584233025 | D: 28.812123169413322 | E: 0 | F: 0.26687500000000003 | G: 2.66525385 | H: 2.451986306 | I: 1.28010026855 | J: 0.2565128475 | K: 1.200097501875 | L: 40.211938023795 | M: 0
+Row 55: A: KIN | B: 661.510593211875 | C: 44.31623502573243 | D: 32.67775888347511 | E: 0 | F: 0.3812500000000001 | G: 3.8075055000000004 | H: 4.466703021 | I: 1.49827054025 | J: 0.37906898575 | K: 1.404632728125 | L: 47.06534604172501 | M: 0
+Row 56: A: CLA | B: 301.726471779375 | C: 26.65486656764468 | D: 24.892434459204395 | E: 0 | F: 0.15250000000000002 | G: 1.5230022 | H: 2.037340833 | I: 1.0662502002499998 | J: 0.22424923156999998 | K: 0.9996124781249999 | L: 33.494241055725006 | M: 0
+Row 57: A: COL | B: 1492.5148621274996 | C: 103.94896420879849 | D: 66.46332653753842 | E: 0 | F: 1.105625 | G: 11.04176595 | H: 10.077874355999999 | I: 3.6391713362499996 | J: 0.87522183567 | K: 3.4117330781249997 | L: 114.317710750125 | M: 0
+
+================================================================================
+Workbook: 26-01-19 1052 2026-003 - Half and Half WS (up one band) Jan 19.xlsx
+Worksheet: Summary Report
+Dimensions: 57 x 15
+Row 1: M: 2026-01-19 10:53:30
+Row 4: I: 2026-003 - Expected
+Row 6: A: Region | B: Wind Speed (kmh) | C: Wind Direction | D: Wind Duration | E: Weather Type 1 | F: Severity 1 | G: Weather Type 2 | H: Severity 2 | J: Ground Soft/Normal/Hard or Frozen | K: Foliage / Season
+Row 7: A: Valley | B: >35 to <=50 | C: North | E: Wet Snow | F: 11-15cm | G: Snow | H: 1-10cm | J: N | K: W
+Row 8: A: South Shore | B: >35 to <=50 | C: North | E: Wet Snow | F: 11-15cm | G: Snow | H: 1-10cm
+Row 9: A: Northern | B: >35 to <=50 | C: North | E: Wet Snow | F: 11-15cm | G: Snow | H: 1-10cm
+Row 10: A: North Eastern | B: >50 to <=60 | C: North | E: Wet Snow | F: 11-15cm | G: Snow | H: 1-10cm
+Row 11: A: Halifax | B: >50 to <=60 | C: North | E: Wet Snow | F: 11-15cm | G: Snow | H: 1-10cm
+Row 12: A: Eastern Shore | B: >50 to <=60 | C: North | E: Wet Snow | F: 11-15cm | G: Snow | H: 1-10cm
+Row 13: A: CB West | B: >50 to <=60 | C: North | E: Wet Snow | F: 11-15cm | G: Snow | H: 1-10cm
+Row 14: A: CB East | B: >50 to <=60 | C: North | E: Wet Snow | F: 11-15cm | G: Snow | H: 1-10cm
+Row 17: B: Customers Out/PH to Repair | F: Damages
+Row 18: A: Region | B: Customers Out | C: PLT Person Hrs | D: Vegetation Person Hrs | E: Transmission Person Hrs | F: Feeders Off | G: Branch-Lines Off | H: Services | I: Conductor Spans | J: Transformers | K: Poles | L: Trees on Spans | M: Transmission Structures
+Row 19: A: West | B: 21350.171970238753 | C: 2013.0173376051434 | D: 828.3330830571717 | E: 0 | F: 12.374000000000002 | G: 307.34407610000005 | H: 105.049017097 | I: 380.237747900125 | J: 8.723815915285 | K: 37.874700809375 | L: 1520.2823057111848 | M: 0
+Row 20: A: Metro | B: 28194.476314668045 | C: 1100.7941338458904 | D: 365.2339805272171 | E: 0 | F: 7.645 | G: 183.60235596625 | H: 125.77935835919999 | I: 160.795392025224 | J: 4.565207939292 | K: 15.878718687500001 | L: 646.73918504555 | M: 0
+...
+Row 53: A: BRT | B: 1199.2430416312502 | C: 124.73507449219025 | D: 56.94026560937988 | E: 0 | F: 0.6975 | G: 17.196754950000003 | H: 5.731786165000001 | I: 23.548897499975 | J: 0.5369936321100001 | K: 2.3437577968750003 | L: 94.223728811115 | M: 0
+Row 54: A: DIG | B: 1006.46752465875 | C: 104.75100880413059 | D: 50.15948978844117 | E: 0 | F: 0.5425 | G: 13.375253850000002 | H: 4.810414931 | I: 20.097294954175002 | J: 0.4252853475000001 | K: 2.000229171875 | L: 80.413194273795 | M: 0
+Row 55: A: KIN | B: 1833.448874461875 | C: 134.679351757237 | D: 56.88923733204312 | E: 0 | F: 0.775 | G: 19.107505500000002 | H: 8.7629750835 | I: 23.522520624625 | J: 0.62847723575 | K: 2.3411325781250003 | L: 94.118189791725 | M: 0
+Row 56: A: CLA | B: 836.2678780293751 | C: 81.91323158168873 | D: 43.33564051230341 | E: 0 | F: 0.31 | G: 7.6430022000000015 | H: 3.9969451455000002 | I: 16.739895534625003 | J: 0.37179390157000003 | K: 1.6660763281250002 | L: 66.979584805725 | M: 0
+Row 57: A: COL | B: 4136.667987127501 | C: 319.71774838179397 | D: 115.70707681496333 | E: 0 | F: 2.2475 | G: 55.41176595 | H: 19.771218606 | I: 57.134196070624995 | J: 1.4510736056700002 | K: 5.686411328125001 | L: 228.60505450012502 | M: 0
+
+================================================================================
+Workbook: 2026-003 Events by ETR 2026-01-18 0900.xlsx
+Worksheet: Set-Up
+Dimensions: 16 x 5
+Row 2: B: Analysis Period
+Row 3: B: Start Time | C: 2025-12-21 09:00:00
+Row 4: B: Daily Start Hour | C: 6
+Row 5: B: Daily End Hour | C: 21
+Row 6: B: Hours Per Event | C: 6
+Row 9: B: Crew Totals
+Row 10: B: Region | C: Day 1 | D: Day 2 | E: Day 3
+Row 11: B: Cape Breton | C: 18 | D: 18 | E: 18
+Row 12: B: Metro | C: 30 | D: 30 | E: 30
+Row 13: B: Northeast | C: 20 | D: 20 | E: 20
+Row 14: B: West | C: 21 | D: 21 | E: 21
+Row 16: B: Provincial Total | C: 89 | D: 89 | E: 89
+
+================================================================================
+Workbook: 2026-003 Events by ETR 2026-01-18 0900.xlsx
+Worksheet: Events By ETR
+Dimensions: 71 x 10
+Row 1: A: ETR Profile | B: Region | C: Type | D: Customer Band | E: Events | F: CI | H: CHI | I: Average Event Duration (Hrs) | J: Average Customer Duration (Hrs)
+Row 2: A: CAPE BRETON RURAL | B: Cape Breton | C: Rural | D: A) 0-1 | E: 10 | F: 10 | H: 18.524 | I: 1.8524 | J: 1.8524
+Row 3: B: Cape Breton | C: Rural | D: B) 1-10 | E: 1 | F: 5 | H: 18.395 | I: 3.679 | J: 3.679
+Row 4: B: Cape Breton | C: Rural | D: C) 10-100 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 5: B: Cape Breton | C: Rural | D: D) 100-1000 | E: 1 | F: 984 | H: 3395.784 | I: 3.451 | J: 3.451
+Row 6: B: Cape Breton | C: Rural | D: E) 1000-4000 | E: 1 | F: 2193 | H: 2581.161 | I: 1.177 | J: 1.177
+Row 7: B: Cape Breton | C: Rural | D: F) >4000 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 8: B: Cape Breton | C: Rural | D: Emergency | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 9: A: CAPE BRETON URBAN | B: Cape Breton | C: Urban | D: A) 0-1 | E: 3 | F: 3 | H: 2.856 | I: 0.952 | J: 0.952
+Row 10: B: Cape Breton | C: Urban | D: B) 1-10 | E: 1 | F: 5 | H: 9.215 | I: 1.843 | J: 1.843
+Row 11: B: Cape Breton | C: Urban | D: C) 10-100 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 12: B: Cape Breton | C: Urban | D: D) 100-1000 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 13: B: Cape Breton | C: Urban | D: E) 1000-4000 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 14: B: Cape Breton | C: Urban | D: F) >4000 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 15: B: Cape Breton | C: Urban | D: Emergency | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+...
+Row 67: B: West | C: Urban | D: C) 10-100 | E: 3 | F: 71 | H: 383.942 | I: 5.137666666666666 | J: 5.4076338028169015
+Row 68: B: West | C: Urban | D: D) 100-1000 | E: 5 | F: 2216 | H: 8469.267 | I: 4.0668 | J: 3.8218713898916965
+Row 69: B: West | C: Urban | D: E) 1000-4000 | E: 7 | F: 9514 | H: 31017.474 | I: 3.4427142857142856 | J: 3.260192768551608
+Row 70: B: West | C: Urban | D: F) >4000 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 71: B: West | C: Urban | D: Emergency | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+
+================================================================================
+Workbook: 2026-003 Events by ETR 2026-01-18 0900.xlsx
+Worksheet: Restoration Proj.
+Dimensions: 35 x 34
+Row 1: A: From Set-Up
+Row 2: A: Start Time | B: 2025-12-21 09:00:00
+Row 3: A: Daily Start Hour | B: 6
+Row 4: A: Daily End Hour | B: 21 | G: Day 1 Start | H: Day 1 End | Q: Day 2 Start | R: Day 2 End | AA: Day 3 Start | AB: Day 3 End
+Row 5: A: Hours Per Event | B: 6 | G: 2025-12-21 09:00:00 | H: 2025-12-21 21:00:00 | Q: 2025-12-22 06:00:00 | R: 2025-12-22 21:00:00 | AA: 2025-12-23 06:00:00 | AB: 2025-12-23 21:00:00
+Row 6: G: Day 1 | O: Day 2 | Y: Day 3
+Row 7: A: ETR Profile | B: Region | C: Crew | D: Customer Band | E: Events | F: CI | G: Start Time | H: End Time | I: Hours | J: Crew Hours Available | K: Crew Hours Required | L: Crew Hours Remaining | M: Events Remaining | N: Next Start | O: Crews
+Row 8: A: CAPE BRETON | B: Cape Breton | C: 18 | D: A) 0-1 | E: 13 | F: 13 | G: 2025-12-21 10:20:00 | H: 2025-12-21 21:00:00 | I: 10.666666666511446 | J: 191.99999999720603 | K: 78 | L: 113.99999999720603 | M: 0 | N: 2025-12-21 14:40:00 | O: 18
+Row 9: B: Cape Breton | C: 18 | D: B) 1-10 | E: 2 | F: 10 | G: 2025-12-21 09:40:00 | H: 2025-12-21 21:00:00 | I: 11.333333333255723 | J: 203.99999999860302 | K: 12 | L: 191.99999999860302 | M: 0 | N: 2025-12-21 10:20:00 | O: 18 | P: 0
+Row 10: B: Cape Breton | C: 18 | D: C) 10-100 | E: 0 | F: 0 | G: 2025-12-21 09:40:00 | H: 2025-12-21 21:00:00 | I: 11.333333333255723 | J: 203.99999999860302 | K: 0 | L: 203.99999999860302 | M: 0 | N: 2025-12-21 09:40:00 | O: 18 | P: 0
+Row 11: B: Cape Breton | C: 18 | D: D) 100-1000 | E: 1 | F: 984 | G: 2025-12-21 09:20:00 | H: 2025-12-21 21:00:00 | I: 11.666666666627862 | J: 209.9999999993015 | K: 6 | L: 203.9999999993015 | M: 0 | N: 2025-12-21 09:40:00 | O: 18 | P: 0
+Row 12: B: Cape Breton | C: 18 | D: E) 1000-4000 | E: 1 | F: 2193 | G: 2025-12-21 09:00:00 | H: 2025-12-21 21:00:00 | I: 12 | J: 216 | K: 6 | L: 210 | M: 0 | N: 2025-12-21 09:20:00 | O: 18 | P: 0
+Row 13: B: Cape Breton | C: 18 | D: F) >4000 | E: 0 | F: 0 | G: 2025-12-21 09:00:00 | H: 2025-12-21 21:00:00 | I: 12 | J: 216 | K: 0 | L: 216 | M: 0 | N: 2025-12-21 09:00:00 | O: 18 | P: 0
+Row 14: B: Cape Breton | C: 18 | D: Emergency | E: 0 | F: 0 | G: 2025-12-21 09:00:00 | H: 2025-12-21 21:00:00 | I: 12 | J: 216 | K: 0 | L: 216 | M: 0 | N: 2025-12-21 09:00:00 | O: 18 | P: 0
+Row 15: A: METRO | B: Metro | C: 30 | D: A) 0-1 | E: 121 | F: 121 | G: 2025-12-21 21:00:00 | H: 2025-12-21 21:00:00 | I: 0 | J: 0 | K: 726 | L: 0 | M: 121 | N: 2025-12-21 21:00:00 | O: 30
+...
+Row 31: B: West | C: 21 | D: C) 10-100 | E: 15 | F: 403 | G: 2025-12-21 21:00:00 | H: 2025-12-21 21:00:00 | I: 0 | J: 0 | K: 90 | L: 0 | M: 15 | N: 2025-12-21 21:00:00 | O: 21 | P: 15
+Row 32: B: West | C: 21 | D: D) 100-1000 | E: 28 | F: 12955 | G: 2025-12-21 13:34:17.143000 | H: 2025-12-21 21:00:00 | I: 7.428571428637952 | J: 156.00000000139698 | K: 168 | L: 0 | M: 2 | N: 2025-12-21 21:00:00 | O: 21 | P: 2
+Row 33: B: West | C: 21 | D: E) 1000-4000 | E: 16 | F: 25730 | G: 2025-12-21 09:00:00 | H: 2025-12-21 21:00:00 | I: 12 | J: 252 | K: 96 | L: 156 | M: 0 | N: 2025-12-21 13:34:17.143000 | O: 21 | P: 0
+Row 34: B: West | C: 21 | D: F) >4000 | E: 0 | F: 0 | G: 2025-12-21 09:00:00 | H: 2025-12-21 21:00:00 | I: 12 | J: 252 | K: 0 | L: 252 | M: 0 | N: 2025-12-21 09:00:00 | O: 21 | P: 0
+Row 35: B: West | C: 21 | D: Emergency | E: 0 | F: 0 | G: 2025-12-21 09:00:00 | H: 2025-12-21 21:00:00 | I: 12 | J: 252 | K: 0 | L: 252 | M: 0 | N: 2025-12-21 09:00:00 | O: 21 | P: 0
+
+================================================================================
+Workbook: 2026-003 Events by ETR 2026-01-18 0900.xlsx
+Worksheet: ETR Profile Map
+Dimensions: 1 x 1
+
+================================================================================
+Workbook: Events by ETR 2025.12.04 1600 All Events.xlsx
+Worksheet: Set-Up
+Dimensions: 16 x 5
+Row 2: B: Analysis Period
+Row 3: B: Start Time | C: 2025-12-04 16:00:00
+Row 4: B: Daily Start Hour | C: 10
+Row 5: B: Daily End Hour | C: 20
+Row 6: B: Hours Per Event | C: 6
+Row 9: B: Crew Totals
+Row 10: B: Region | C: Day 1 | D: Day 2 | E: Day 3
+Row 11: B: Cape Breton | C: 25 | D: 25 | E: 25
+Row 12: B: Metro | C: 22 | D: 22 | E: 22
+Row 13: B: Northeast | C: 22 | D: 22 | E: 22
+Row 14: B: West | C: 23 | D: 23 | E: 23
+Row 16: B: Provincial Total | C: 92 | D: 92 | E: 92
+
+================================================================================
+Workbook: Events by ETR 2025.12.04 1600 All Events.xlsx
+Worksheet: Events By ETR
+Dimensions: 72 x 10
+Row 1: A: ETR Profile | B: Region | C: Type | D: Customer Band | E: Events | F: CI | H: CHI | I: Average Event Duration (Hrs) | J: Average Customer Duration (Hrs)
+Row 2: A: CAPE BRETON RURAL | B: Cape Breton | C: Rural | D: A) 0-1 | E: 5 | F: 5 | H: 106.12400000000001 | I: 21.224800000000002 | J: 21.224800000000002
+Row 3: B: Cape Breton | C: Rural | D: B) 1-10 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 4: B: Cape Breton | C: Rural | D: C) 10-100 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 5: B: Cape Breton | C: Rural | D: D) 100-1000 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 6: B: Cape Breton | C: Rural | D: E) 1000-4000 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 7: B: Cape Breton | C: Rural | D: F) >4000 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 8: B: Cape Breton | C: Rural | D: Emergency | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 9: A: CAPE BRETON URBAN | B: Cape Breton | C: Urban | D: A) 0-1 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 10: B: Cape Breton | C: Urban | D: B) 1-10 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 11: B: Cape Breton | C: Urban | D: C) 10-100 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 12: B: Cape Breton | C: Urban | D: D) 100-1000 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 13: B: Cape Breton | C: Urban | D: E) 1000-4000 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 14: B: Cape Breton | C: Urban | D: F) >4000 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 15: B: Cape Breton | C: Urban | D: Emergency | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+...
+Row 68: B: West | C: Urban | D: D) 100-1000 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 69: B: West | C: Urban | D: E) 1000-4000 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 70: B: West | C: Urban | D: F) >4000 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 71: B: West | C: Urban | D: Emergency | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 72: E: 45 | F: 2350
+
+================================================================================
+Workbook: Events by ETR 2025.12.04 1600 All Events.xlsx
+Worksheet: Restoration Proj.
+Dimensions: 36 x 37
+Row 1: A: From Set-Up
+Row 2: A: Start Time | B: 2025-12-04 16:00:00
+Row 3: A: Daily Start Hour | B: 10
+Row 4: A: Daily End Hour | B: 20 | J: Day 1 Start | K: Day 1 End | T: Day 2 Start | U: Day 2 End | AD: Day 3 Start | AE: Day 3 End
+Row 5: A: Hours Per Event | B: 6 | J: 2025-12-04 16:00:00 | K: 2025-12-04 20:00:00 | T: 2025-12-05 10:00:00 | U: 2025-12-05 20:00:00 | AD: 2025-12-06 10:00:00 | AE: 2025-12-06 20:00:00
+Row 6: J: Day 1 | R: Day 2 | AB: Day 3
+Row 7: A: ETR Profile | B: Region | C: Crew | D: Customer Band | E: Events | F: CI | G: Nested Events Factor | H: Nested Events | I: Projected Events | J: Start Time | K: End Time | L: Hours | M: Crew Hours Available | N: Crew Hours Required | O: Crew Hours Remaining
+Row 8: A: CAPE BRETON | B: Cape Breton | C: 25 | D: A) 0-1 | E: 5 | F: 5 | H: 0 | I: 5 | J: 2025-12-04 16:00:00 | K: 2025-12-04 20:00:00 | L: 4.000000000116415 | M: 100.00000000291038 | N: 30 | O: 70.00000000291038 | P: 0
+Row 9: B: Cape Breton | C: 25 | D: B) 1-10 | E: 0 | F: 0 | G: 0 | H: 0 | I: 0 | J: 2025-12-04 16:00:00 | K: 2025-12-04 20:00:00 | L: 4.000000000116415 | M: 100.00000000291038 | N: 0 | O: 100.00000000291038 | P: 0
+Row 10: B: Cape Breton | C: 25 | D: C) 10-100 | E: 0 | F: 0 | G: 1 | H: 0 | I: 0 | J: 2025-12-04 16:00:00 | K: 2025-12-04 20:00:00 | L: 4.000000000116415 | M: 100.00000000291038 | N: 0 | O: 100.00000000291038 | P: 0
+Row 11: B: Cape Breton | C: 25 | D: D) 100-1000 | E: 0 | F: 0 | G: 2 | H: 0 | I: 0 | J: 2025-12-04 16:00:00 | K: 2025-12-04 20:00:00 | L: 4.000000000116415 | M: 100.00000000291038 | N: 0 | O: 100.00000000291038 | P: 0
+Row 12: B: Cape Breton | C: 25 | D: E) 1000-4000 | E: 0 | F: 0 | G: 3 | H: 0 | I: 0 | J: 2025-12-04 16:00:00 | K: 2025-12-04 20:00:00 | L: 4.000000000116415 | M: 100.00000000291038 | N: 0 | O: 100.00000000291038 | P: 0
+Row 13: B: Cape Breton | C: 25 | D: F) >4000 | E: 0 | F: 0 | G: 4 | H: 0 | J: 2025-12-04 16:00:00 | K: 2025-12-04 20:00:00 | L: 4.000000000116415 | M: 100.00000000291038 | N: 0 | O: 100.00000000291038 | P: 0 | Q: 2025-12-04 16:00:00
+Row 14: B: Cape Breton | C: 25 | D: Emergency | E: 0 | F: 0 | H: 0 | J: 2025-12-04 16:00:00 | K: 2025-12-04 20:00:00 | L: 4.000000000116415 | M: 100.00000000291038 | N: 0 | O: 100.00000000291038 | P: 0 | Q: 2025-12-04 16:00:00 | R: 25
+Row 15: A: METRO | B: Metro | C: 22 | D: A) 0-1 | E: 4 | F: 4 | H: 0 | I: 4 | J: 2025-12-04 17:05:27.273000 | K: 2025-12-04 20:00:00 | L: 2.9090909093501978 | M: 64.00000000570435 | N: 24 | O: 40.00000000570435 | P: 0
+...
+Row 32: B: West | C: 23 | D: D) 100-1000 | E: 0 | F: 0 | G: 2 | H: 0 | I: 0 | J: 2025-12-04 16:00:00 | K: 2025-12-04 20:00:00 | L: 4.000000000116415 | M: 92.00000000267755 | N: 0 | O: 92.00000000267755 | P: 0
+Row 33: B: West | C: 23 | D: E) 1000-4000 | E: 0 | F: 0 | G: 3 | H: 0 | I: 0 | J: 2025-12-04 16:00:00 | K: 2025-12-04 20:00:00 | L: 4.000000000116415 | M: 92.00000000267755 | N: 0 | O: 92.00000000267755 | P: 0
+Row 34: B: West | C: 23 | D: F) >4000 | E: 0 | F: 0 | G: 4 | H: 0 | J: 2025-12-04 16:00:00 | K: 2025-12-04 20:00:00 | L: 4.000000000116415 | M: 92.00000000267755 | N: 0 | O: 92.00000000267755 | P: 0 | Q: 2025-12-04 16:00:00
+Row 35: B: West | C: 23 | D: Emergency | E: 0 | F: 0 | H: 0 | J: 2025-12-04 16:00:00 | K: 2025-12-04 20:00:00 | L: 4.000000000116415 | M: 92.00000000267755 | N: 0 | O: 92.00000000267755 | P: 0 | Q: 2025-12-04 16:00:00 | R: 23
+Row 36: E: 45 | F: 2350
+
+================================================================================
+Workbook: Events by ETR 2025.12.04 1600 All Events.xlsx
+Worksheet: ETR Profile Map
+Dimensions: 1 x 1
+
+================================================================================
+Workbook: Events by ETR 2025.12.04 1600 All Events.xlsx
+Worksheet: Sheet2
+Dimensions: 8 x 4
+Row 3: A: Row Labels | B: Sum of Internal | C: Sum of External
+Row 4: A: CENTRAL | B: 19 | C: 12 | D: 31
+Row 5: A: EAST | B: 14 | C: 21 | D: 35
+Row 6: A: NORTHEAST | B: 14 | C: 40 | D: 54
+Row 7: A: WEST | B: 11 | C: 43 | D: 54
+Row 8: A: Grand Total | B: 58 | C: 116
+
+================================================================================
+Workbook: Events by ETR 2025.12.04 1600 All Events.xlsx
+Worksheet: Sheet1
+Dimensions: 34 x 4
+Row 1: A: Region | B: Depot | C: Internal | D: External
+Row 2: A: CENTRAL | B: BAY | C: 3 | D: 2
+Row 3: A: CENTRAL | B: CHE | C: 1 | D: 0
+Row 4: A: CENTRAL | B: DAR | C: 4 | D: 2
+Row 5: A: CENTRAL | B: HFX | C: 5 | D: 2
+Row 6: A: CENTRAL | B: SAC | C: 5 | D: 6
+Row 7: A: CENTRAL | B: WIN | C: 1 | D: 0
+Row 8: A: EAST | B: BAD | C: 0 | D: 2
+Row 9: A: EAST | B: CHC | C: 0 | D: 1
+Row 10: A: EAST | B: ING | C: 0 | D: 2
+Row 11: A: EAST | B: MAB | C: 1 | D: 0
+Row 12: A: EAST | B: PHA | C: 3 | D: 7
+Row 13: A: EAST | B: RIB | C: 2 | D: 0
+Row 14: A: EAST | B: SYD | C: 8 | D: 9
+Row 15: A: NORTHEAST | B: AMH | C: 3 | D: 7
+...
+Row 30: A: WEST | B: DIG | C: 1 | D: 21
+Row 31: A: WEST | B: KIN | C: 0 | D: 0
+Row 32: A: WEST | B: LIV | C: 2 | D: 2
+Row 33: A: WEST | B: SHE | C: 0 | D: 0
+Row 34: A: WEST | B: YAR | C: 3 | D: 23
+
+================================================================================
+Workbook: Events by ETR 2025.12.04 1700 All Events.xlsx
+Worksheet: Set-Up
+Dimensions: 16 x 5
+Row 2: B: Analysis Period
+Row 3: B: Start Time | C: 2025-12-04 17:00:00
+Row 4: B: Daily Start Hour | C: 10
+Row 5: B: Daily End Hour | C: 20
+Row 6: B: Hours Per Event | C: 6
+Row 9: B: Crew Totals
+Row 10: B: Region | C: Day 1 | D: Day 2 | E: Day 3
+Row 11: B: Cape Breton | C: 25 | D: 25 | E: 25
+Row 12: B: Metro | C: 22 | D: 22 | E: 22
+Row 13: B: Northeast | C: 22 | D: 22 | E: 22
+Row 14: B: West | C: 23 | D: 23 | E: 23
+Row 16: B: Provincial Total | C: 92 | D: 92 | E: 92
+
+================================================================================
+Workbook: Events by ETR 2025.12.04 1700 All Events.xlsx
+Worksheet: Events By ETR
+Dimensions: 72 x 10
+Row 1: A: ETR Profile | B: Region | C: Type | D: Customer Band | E: Events | F: CI | H: CHI | I: Average Event Duration (Hrs) | J: Average Customer Duration (Hrs)
+Row 2: A: CAPE BRETON RURAL | B: Cape Breton | C: Rural | D: A) 0-1 | E: 4 | F: 4 | H: 52.471 | I: 13.11775 | J: 13.11775
+Row 3: B: Cape Breton | C: Rural | D: B) 1-10 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 4: B: Cape Breton | C: Rural | D: C) 10-100 | E: 1 | F: 15 | H: 9.36 | I: 0.624 | J: 0.624
+Row 5: B: Cape Breton | C: Rural | D: D) 100-1000 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 6: B: Cape Breton | C: Rural | D: E) 1000-4000 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 7: B: Cape Breton | C: Rural | D: F) >4000 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 8: B: Cape Breton | C: Rural | D: Emergency | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 9: A: CAPE BRETON URBAN | B: Cape Breton | C: Urban | D: A) 0-1 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 10: B: Cape Breton | C: Urban | D: B) 1-10 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 11: B: Cape Breton | C: Urban | D: C) 10-100 | E: 1 | F: 21 | H: 2.163 | I: 0.103 | J: 0.103
+Row 12: B: Cape Breton | C: Urban | D: D) 100-1000 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 13: B: Cape Breton | C: Urban | D: E) 1000-4000 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 14: B: Cape Breton | C: Urban | D: F) >4000 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 15: B: Cape Breton | C: Urban | D: Emergency | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+...
+Row 68: B: West | C: Urban | D: D) 100-1000 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 69: B: West | C: Urban | D: E) 1000-4000 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 70: B: West | C: Urban | D: F) >4000 | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 71: B: West | C: Urban | D: Emergency | E: 0 | F: 0 | H: No Events | I: No Events | J: No Events
+Row 72: E: 35 | F: 2701
+
+================================================================================
+Workbook: Events by ETR 2025.12.04 1700 All Events.xlsx
+Worksheet: Restoration Proj.
+Dimensions: 36 x 37
+Row 1: A: From Set-Up
+Row 2: A: Start Time | B: 2025-12-04 17:00:00
+Row 3: A: Daily Start Hour | B: 10
+Row 4: A: Daily End Hour | B: 20 | J: Day 1 Start | K: Day 1 End | T: Day 2 Start | U: Day 2 End | AD: Day 3 Start | AE: Day 3 End
+Row 5: A: Hours Per Event | B: 6 | J: 2025-12-04 17:00:00 | K: 2025-12-04 20:00:00 | T: 2025-12-05 10:00:00 | U: 2025-12-05 20:00:00 | AD: 2025-12-06 10:00:00 | AE: 2025-12-06 20:00:00
+Row 6: J: Day 1 | R: Day 2 | AB: Day 3
+Row 7: A: ETR Profile | B: Region | C: Crew | D: Customer Band | E: Events | F: CI | G: Nested Events Factor | H: Nested Events | I: Projected Events | J: Start Time | K: End Time | L: Hours | M: Crew Hours Available | N: Crew Hours Required | O: Crew Hours Remaining
+Row 8: A: CAPE BRETON | B: Cape Breton | C: 25 | D: A) 0-1 | E: 4 | F: 4 | H: 0 | I: 4 | J: 2025-12-04 17:57:36 | K: 2025-12-04 20:00:00 | L: 2.0400000001536682 | M: 51.000000003841706 | N: 24 | O: 27.000000003841706 | P: 0
+Row 9: B: Cape Breton | C: 25 | D: B) 1-10 | E: 0 | F: 0 | G: 0 | H: 2 | I: 2 | J: 2025-12-04 17:28:48 | K: 2025-12-04 20:00:00 | L: 2.520000000076834 | M: 63.00000000192085 | N: 12 | O: 51.00000000192085 | P: 0
+Row 10: B: Cape Breton | C: 25 | D: C) 10-100 | E: 2 | F: 36 | G: 1 | H: 0 | I: 2 | J: 2025-12-04 17:00:00 | K: 2025-12-04 20:00:00 | L: 3 | M: 75 | N: 12 | O: 63 | P: 0
+Row 11: B: Cape Breton | C: 25 | D: D) 100-1000 | E: 0 | F: 0 | G: 2 | H: 0 | I: 0 | J: 2025-12-04 17:00:00 | K: 2025-12-04 20:00:00 | L: 3 | M: 75 | N: 0 | O: 75 | P: 0
+Row 12: B: Cape Breton | C: 25 | D: E) 1000-4000 | E: 0 | F: 0 | G: 3 | H: 0 | I: 0 | J: 2025-12-04 17:00:00 | K: 2025-12-04 20:00:00 | L: 3 | M: 75 | N: 0 | O: 75 | P: 0
+Row 13: B: Cape Breton | C: 25 | D: F) >4000 | E: 0 | F: 0 | G: 4 | H: 0 | J: 2025-12-04 17:00:00 | K: 2025-12-04 20:00:00 | L: 3 | M: 75 | N: 0 | O: 75 | P: 0 | Q: 2025-12-04 17:00:00
+Row 14: B: Cape Breton | C: 25 | D: Emergency | E: 0 | F: 0 | H: 0 | J: 2025-12-04 17:00:00 | K: 2025-12-04 20:00:00 | L: 3 | M: 75 | N: 0 | O: 75 | P: 0 | Q: 2025-12-04 17:00:00 | R: 25
+Row 15: A: METRO | B: Metro | C: 22 | D: A) 0-1 | E: 5 | F: 5 | H: 0 | I: 5 | J: 2025-12-04 18:05:27.273000 | K: 2025-12-04 20:00:00 | L: 1.9090909092337824 | M: 42.000000003143214 | N: 30 | O: 12.000000003143214 | P: 0
+...
+Row 32: B: West | C: 23 | D: D) 100-1000 | E: 0 | F: 0 | G: 2 | H: 0 | I: 0 | J: 2025-12-04 17:00:00 | K: 2025-12-04 20:00:00 | L: 3 | M: 69 | N: 0 | O: 69 | P: 0
+Row 33: B: West | C: 23 | D: E) 1000-4000 | E: 0 | F: 0 | G: 3 | H: 0 | I: 0 | J: 2025-12-04 17:00:00 | K: 2025-12-04 20:00:00 | L: 3 | M: 69 | N: 0 | O: 69 | P: 0
+Row 34: B: West | C: 23 | D: F) >4000 | E: 0 | F: 0 | G: 4 | H: 0 | J: 2025-12-04 17:00:00 | K: 2025-12-04 20:00:00 | L: 3 | M: 69 | N: 0 | O: 69 | P: 0 | Q: 2025-12-04 17:00:00
+Row 35: B: West | C: 23 | D: Emergency | E: 0 | F: 0 | H: 0 | J: 2025-12-04 17:00:00 | K: 2025-12-04 20:00:00 | L: 3 | M: 69 | N: 0 | O: 69 | P: 0 | Q: 2025-12-04 17:00:00 | R: 23
+Row 36: E: 35 | F: 2701
+
+================================================================================
+Workbook: Events by ETR 2025.12.04 1700 All Events.xlsx
+Worksheet: ETR Profile Map
+Dimensions: 1 x 1
+
+================================================================================
+Workbook: Events by ETR 2025.12.04 1700 All Events.xlsx
+Worksheet: Sheet2
+Dimensions: 8 x 4
+Row 3: A: Row Labels | B: Sum of Internal | C: Sum of External
+Row 4: A: CENTRAL | B: 19 | C: 12 | D: 31
+Row 5: A: EAST | B: 14 | C: 21 | D: 35
+Row 6: A: NORTHEAST | B: 14 | C: 40 | D: 54
+Row 7: A: WEST | B: 11 | C: 43 | D: 54
+Row 8: A: Grand Total | B: 58 | C: 116
+
+================================================================================
+Workbook: Events by ETR 2025.12.04 1700 All Events.xlsx
+Worksheet: Sheet1
+Dimensions: 34 x 4
+Row 1: A: Region | B: Depot | C: Internal | D: External
+Row 2: A: CENTRAL | B: BAY | C: 3 | D: 2
+Row 3: A: CENTRAL | B: CHE | C: 1 | D: 0
+Row 4: A: CENTRAL | B: DAR | C: 4 | D: 2
+Row 5: A: CENTRAL | B: HFX | C: 5 | D: 2
+Row 6: A: CENTRAL | B: SAC | C: 5 | D: 6
+Row 7: A: CENTRAL | B: WIN | C: 1 | D: 0
+Row 8: A: EAST | B: BAD | C: 0 | D: 2
+Row 9: A: EAST | B: CHC | C: 0 | D: 1
+Row 10: A: EAST | B: ING | C: 0 | D: 2
+Row 11: A: EAST | B: MAB | C: 1 | D: 0
+Row 12: A: EAST | B: PHA | C: 3 | D: 7
+Row 13: A: EAST | B: RIB | C: 2 | D: 0
+Row 14: A: EAST | B: SYD | C: 8 | D: 9
+Row 15: A: NORTHEAST | B: AMH | C: 3 | D: 7
+...
+Row 30: A: WEST | B: DIG | C: 1 | D: 21
+Row 31: A: WEST | B: KIN | C: 0 | D: 0
+Row 32: A: WEST | B: LIV | C: 2 | D: 2
+Row 33: A: WEST | B: SHE | C: 0 | D: 0
+Row 34: A: WEST | B: YAR | C: 3 | D: 23

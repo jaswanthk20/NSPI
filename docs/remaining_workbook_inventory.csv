@@ -1,0 +1,44 @@
+workbook_group,source_file,source_sheet,source_rows,source_columns,populated_rows,populated_cells,formulas,cached_errors
+scenario_planning,2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx,Summary,14,11,5,9,0,0
+scenario_planning,2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx,Regional Scenarios,41,13,31,287,172,0
+scenario_planning,2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx,Regional Crew Allocation,71,23,28,174,81,0
+scenario_planning,2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx,Restoration Target,58,13,42,219,145,0
+scenario_planning,2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx,Restoration Target Graphs,1,1,0,0,0,0
+scenario_planning,2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx,Depot Breakdown,168,12,149,1201,889,0
+scenario_planning,2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx,Depot Allocation,169,27,153,2049,1677,0
+scenario_planning,2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx,Scenario 1,57,15,50,561,0,0
+scenario_planning,2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx,Scenario 2,57,15,50,561,0,0
+scenario_planning,2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx,Scenario 3,57,15,50,561,0,0
+scenario_planning,2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx,Scenario 4,57,15,50,561,0,0
+scenario_planning,2026-007 Scenario Planning Model (Feb 23 Snow Wind) 2026.02.23 0400.xlsx,Change Log,8,5,6,21,0,0
+scenario_planning,Scenario Planning Model (2025.12.04 1400).xlsx,Summary,14,11,5,9,0,0
+scenario_planning,Scenario Planning Model (2025.12.04 1400).xlsx,Regional Scenarios,41,13,31,286,172,0
+scenario_planning,Scenario Planning Model (2025.12.04 1400).xlsx,Regional Crew Allocation,71,23,14,122,69,0
+scenario_planning,Scenario Planning Model (2025.12.04 1400).xlsx,Restoration Target,58,13,42,219,145,0
+scenario_planning,Scenario Planning Model (2025.12.04 1400).xlsx,Restoration Target Graphs,1,1,0,0,0,0
+scenario_planning,Scenario Planning Model (2025.12.04 1400).xlsx,Depot Breakdown,168,12,149,1201,889,0
+scenario_planning,Scenario Planning Model (2025.12.04 1400).xlsx,Depot Allocation,169,27,153,2049,1677,0
+scenario_planning,Scenario Planning Model (2025.12.04 1400).xlsx,Scenario 1,57,15,50,563,0,0
+scenario_planning,Scenario Planning Model (2025.12.04 1400).xlsx,Scenario 2,57,15,50,563,0,0
+scenario_planning,Scenario Planning Model (2025.12.04 1400).xlsx,Scenario 3,57,15,50,563,0,0
+scenario_planning,Scenario Planning Model (2025.12.04 1400).xlsx,Scenario 4,57,15,50,563,0,0
+scenario_planning,Scenario Planning Model (2025.12.04 1400).xlsx,Change Log,8,5,6,21,0,0
+storm_scenarios,26-01-19 1046 2026-003 - Max Case WS Jan 19.xlsx,Summary Report,57,15,50,539,0,0
+storm_scenarios,26-01-19 1049 2026-003 - Half and Half WS Jan 19.xlsx,Summary Report,57,15,50,555,0,0
+storm_scenarios,26-01-19 1052 2026-003 - Half and Half WS (up one band) Jan 19.xlsx,Summary Report,57,15,50,555,0,0
+operational_projections,2026-003 Events by ETR 2026-01-18 0900.xlsx,Set-Up,16,5,12,34,3,0
+operational_projections,2026-003 Events by ETR 2026-01-18 0900.xlsx,Events By ETR,71,10,71,579,350,0
+operational_projections,2026-003 Events by ETR 2026-01-18 0900.xlsx,Restoration Proj.,35,34,35,986,878,0
+operational_projections,2026-003 Events by ETR 2026-01-18 0900.xlsx,ETR Profile Map,1,1,0,0,0,0
+operational_projections,Events by ETR 2025.12.04 1600 All Events.xlsx,Set-Up,16,5,12,34,15,0
+operational_projections,Events by ETR 2025.12.04 1600 All Events.xlsx,Events By ETR,72,10,72,581,352,0
+operational_projections,Events by ETR 2025.12.04 1600 All Events.xlsx,Restoration Proj.,36,37,36,1060,928,0
+operational_projections,Events by ETR 2025.12.04 1600 All Events.xlsx,ETR Profile Map,1,1,0,0,0,0
+operational_projections,Events by ETR 2025.12.04 1600 All Events.xlsx,Sheet2,8,4,6,22,4,0
+operational_projections,Events by ETR 2025.12.04 1600 All Events.xlsx,Sheet1,34,4,34,136,0,0
+operational_projections,Events by ETR 2025.12.04 1700 All Events.xlsx,Set-Up,16,5,12,34,15,0
+operational_projections,Events by ETR 2025.12.04 1700 All Events.xlsx,Events By ETR,72,10,72,581,352,0
+operational_projections,Events by ETR 2025.12.04 1700 All Events.xlsx,Restoration Proj.,36,37,36,1060,928,0
+operational_projections,Events by ETR 2025.12.04 1700 All Events.xlsx,ETR Profile Map,1,1,0,0,0,0
+operational_projections,Events by ETR 2025.12.04 1700 All Events.xlsx,Sheet2,8,4,6,22,4,0
+operational_projections,Events by ETR 2025.12.04 1700 All Events.xlsx,Sheet1,34,4,34,136,0,0

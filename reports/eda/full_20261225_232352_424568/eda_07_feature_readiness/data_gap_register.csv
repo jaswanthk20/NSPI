@@ -1,0 +1,9 @@
+item,current_evidence,modelling_consequence
+ETR issuance/revision logs,requested; missing in current historical schema,Initial ETR error and actual revision counts cannot be established
+Verified storm dates and affected regions,unverified / not fully established,No certified storm-only training set
+Historical weather forecasts as issued,not established,No weather features known at initial ETR
+Historical observed weather,external/NSP enrichment pending,No measured weather covariates in historical outage table
+Crew availability and work times,planning snapshots only; historical detail unconfirmed,No learned crew productivity or feasible schedule
+Travel/access restrictions,historical coverage unconfirmed,No route or traffic effect estimation
+Nested dependencies/feeder topology,explicit relationships unavailable,Do not infer parent/child from repeated IDs
+Forecast cutoff and client KPIs,pending agreement,No final evaluation or revision policy

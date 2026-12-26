@@ -1,0 +1,8 @@
+revision_number,etr_type,implementation_verification_status,source_rows,elapsed_hours_nonmissing,elapsed_hours_median,elapsed_hours_min,elapsed_hours_max
+1,elapsed_hours,header_stated_unverified,77,77,12.0,6.0,24.0
+2,fixed_datetime,header_stated_unverified,77,0,,,
+3,fixed_datetime,header_stated_unverified,77,0,,,
+4,elapsed_hours,header_stated_unverified,21,21,12.0,8.0,24.0
+4,fixed_datetime,header_stated_unverified,56,0,,,
+5,default_instruction,header_stated_unverified,21,0,,,
+5,fixed_datetime,header_stated_unverified,56,0,,,

@@ -1,0 +1,4 @@
+snapshot_id,records,distinct_incidents,reported_customers_sum,reported_rough_ch_sum,median_reported_elapsed_hours,median_ticket_delay_hours,negative_ticket_delays,zero_ch_positive_rough_records
+2025-12-04_1600,45,45,2350.0,8044.4710000000005,7.143,0.023333333333333334,0,36
+2025-12-04_1700,35,35,2701.0,6189.111,2.557,0.02,2,32
+2026-01-18_0900,523,523,128186.0,579417.696,3.111,0.0033333333333333335,8,474

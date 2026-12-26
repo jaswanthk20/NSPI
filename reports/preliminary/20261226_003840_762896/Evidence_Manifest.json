@@ -1,0 +1,187 @@
+{
+  "stage01": "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\20261225_232358_650953",
+  "full": "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568",
+  "run_status": [
+    "eda_01: PASS",
+    "eda_02_historical: PASS",
+    "eda_03_etr: PASS",
+    "eda_04_storms: PASS",
+    "eda_05_operations: PASS",
+    "eda_06_planning: PASS",
+    "eda_07_feature_readiness: PASS"
+  ],
+  "input_files": {
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\20261225_232358_650953\\table_inventory.csv": {
+      "rows": 26,
+      "sha256": "f2d46d05f4e1c133eb8f108e615878fd9cf44f3a197803a67c7a62151db1e607"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\20261225_232358_650953\\column_profile.csv": {
+      "rows": 485,
+      "sha256": "48efc0dbbb5903f9ce680c90364bffc092b72b9892949687f182c3de9dd19d67"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\20261225_232358_650953\\boolean_flags.csv": {
+      "rows": 85,
+      "sha256": "c1530eafbc7ada4dbcdadd45fb39a5cca919f83907390961ae82ad4488d9f5c0"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\20261225_232358_650953\\outage_summary.csv": {
+      "rows": 1,
+      "sha256": "9e8e29d1cae57209fed440e191cef28041cbf38a58bfd0bef8c041aa1336890a"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\20261225_232358_650953\\incident_join_audit.csv": {
+      "rows": 5,
+      "sha256": "d6054bef3a6b0a5ebc3c0b46d7751429fb28708f2a1f547699ba9a839cdc3f67"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\20261225_232358_650953\\etr_distinct_estimates_distribution.csv": {
+      "rows": 5,
+      "sha256": "4264170c89696b71dfc1d96ba6273c88d592d9c8c9832dff70eb32eaf0743b05"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_02_historical\\duration_by_year.csv": {
+      "rows": 10,
+      "sha256": "237165fe11d520e14c22849df824c9ce16c1f426518f6ce122ac4135efd00ad6"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_02_historical\\duration_bands.csv": {
+      "rows": 11,
+      "sha256": "149686a3667aa97fbd868cb1629c1589ff9fa24bdd9b4ae5fe2188e28485816a"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_02_historical\\numeric_distribution.csv": {
+      "rows": 5,
+      "sha256": "416d97001c1acd04436aa7d5b5ecb08c4368ace96f6695a956876e34eebf49a5"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_02_historical\\duration_by_territory.csv": {
+      "rows": 4,
+      "sha256": "6cf73fb38af512f6191946a567761159d2f379af0abb6a6be20d405d48e549f6"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_02_historical\\duration_by_cea.csv": {
+      "rows": 10,
+      "sha256": "a78e7b2b2d98dc4ab9e0c422b15249e73ea76fdd7096766154cbce62d175cac0"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_03_etr\\link_and_estimate_status.csv": {
+      "rows": 8,
+      "sha256": "fe154908553db0924154a427893f25037ae4960e24a0fe2956492ba24fa075c6"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_03_etr\\etr_availability_by_duration.csv": {
+      "rows": 14,
+      "sha256": "15f8c32a7a5bff4b2281234358075aa5f9d658c2d34cacf9b21b563172c544a8"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_03_etr\\error_sensitivity.csv": {
+      "rows": 2,
+      "sha256": "e8fa44fa8e2d1e47d55ae3ed117058388a0074fff7bc16e84bcaf20066787121"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_03_etr\\cohort_waterfall.csv": {
+      "rows": 4,
+      "sha256": "91b9f18d966832023323fe967c227eca2896c0637b5f789a6e72433ae678a7f0"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_03_etr\\strict_tolerance_sensitivity.csv": {
+      "rows": 7,
+      "sha256": "4b41585a3c080be8438d27d45204b1941d10df01f82599c992a7159a6227b0f0"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_03_etr\\strict_error_by_year.csv": {
+      "rows": 10,
+      "sha256": "9fd641c79239275af3b92f44f66863543191f0be4e3159ef13dd2f02f8db8041"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_04_storms\\candidate_window_duration_summary.csv": {
+      "rows": 5,
+      "sha256": "44f543149bd33fd83a1e4403fe28d1f31a9f1bc4a7eaa3d0d2955dba64bf97ea"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_04_storms\\candidate_assignment_sensitivity.csv": {
+      "rows": 6,
+      "sha256": "e5eed2be7c3dd8a904f2468526b4686a94e36f42e18275dfabe18375c09631a3"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_04_storms\\candidate_storm_window_counts.csv": {
+      "rows": 400,
+      "sha256": "6532eb9e0956c4c2b16e2a8588e413b22ebdfcd4e4e00ca218cf157a42391cff"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_04_storms\\storm_records_by_weather_type_1.csv": {
+      "rows": 9,
+      "sha256": "3b2652cc8f87a17d603e045ab8d32d0c2059f3e973af6c4aaedf2dbc9f17a2a5"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_04_storms\\storm_records_by_timeline_verification_status.csv": {
+      "rows": 1,
+      "sha256": "2966b3487253c8277ab4dbed04bdd94a32fe3fbc46bd4b63a7e3155072d593df"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_05_operations\\active_by_snapshot_id.csv": {
+      "rows": 3,
+      "sha256": "db18ebbd772ae217bc26a6092295e105d163bfe03fd0eaf467a8d1ea1c0a663e"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_05_operations\\infoview_by_snapshot_id.csv": {
+      "rows": 1,
+      "sha256": "a8da0209d3c412fb23745dc2b2b358a4673cc320b514e0d63ea25d03eee3e6e5"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_05_operations\\feeder_snapshot_inventory.csv": {
+      "rows": 4,
+      "sha256": "470596a51b8a55cbdb59a75f26d168646480b492e7123e41b67a4cab886c20e6"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_05_operations\\feeder_reference_match_audit.csv": {
+      "rows": 29,
+      "sha256": "98a5b82655f3938028c9a6f30777761470f2d929af387993658f76e6dd0139da"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_06_planning\\etr_matrix_quality.csv": {
+      "rows": 54,
+      "sha256": "40091ec034d2dc8651564dae55d419ce28083c7155c663000168b27a010cec94"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_06_planning\\projection_capacity_gap.csv": {
+      "rows": 36,
+      "sha256": "39324893e44d9a60326cfc38e3fc28b61a1b41c356f95025158f59bb49b35e92"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_06_planning\\projection_setup_profile.csv": {
+      "rows": 3,
+      "sha256": "02f1ac01d1b18eebf06c8e85a90bbef678c2d0592d8aea978c0b1505f2b1ce4e"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_06_planning\\scenario_weather_inputs.csv": {
+      "rows": 24,
+      "sha256": "c9e6677ed0451d4641b07e21fe0a9c15e27d0bef921da328171be616780092a9"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_06_planning\\storm_scenario_regional_impact_scenario_range.csv": {
+      "rows": 48,
+      "sha256": "787a62ac5929b2fc882d654b70cfd220f4983524657b76de7b82cdbce0ba1e3a"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_07_feature_readiness\\data_gap_register.csv": {
+      "rows": 8,
+      "sha256": "bf455549aa59939c443e5c1246d393d43aea2ddade79adf4059f737a38ab0030"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_07_feature_readiness\\historical_feature_readiness.csv": {
+      "rows": 14,
+      "sha256": "49dd78e56b37c1d60fc7af280eab5585b1b818eb8eb860e51eec1efe70db4255"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_02_historical\\duration_monthly.png": {
+      "sha256": "d65ad1336ba8c887816f649cad751f003d9acc02f119aea7634757436ca5293e"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_02_historical\\duration_bands.png": {
+      "sha256": "5089d0a2d9d4bcc4bf3d4d03dec45c08b3ce3d6b5e62e591083e4a6d6e154f9d"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_03_etr\\recorded_etr_error_year.png": {
+      "sha256": "dfd4507ffc57899a62cde32ae0f4fbaf71db920ef176c048eb9a4852a4ad91b5"
+    },
+    "C:\\Users\\jaswa\\OneDrive - S2Integrators LLC\\Desktop\\NSPI\\reports\\eda\\full_20261225_232352_424568\\eda_04_storms\\candidate_coverage.png": {
+      "sha256": "e8fa81d75cbe1c17a25961a6040d4001bb92418fa6c0bd7d8beb76dc7a80cbb6"
+    }
+  },
+  "checks": [
+    [
+      "Historical rows \u2014 stage 01 inventory vs outage summary",
+      155545.0,
+      155545.0
+    ],
+    [
+      "Historical records \u2014 stage 02 year table vs stage 01",
+      155545.0,
+      155545.0
+    ],
+    [
+      "Eligible durations \u2014 stage 02 duration bands vs stage 01",
+      155541.0,
+      155541.0
+    ],
+    [
+      "Active snapshot rows vs inventory",
+      603.0,
+      603.0
+    ],
+    [
+      "ETR matrix rows vs inventory",
+      54.0,
+      54.0
+    ]
+  ],
+  "notes": "Explicit run pair selected by user; reconciliation reduces but does not eliminate mixed-version risk. No source records written."
+}

@@ -1,0 +1,4 @@
+snapshot_id,snapshot_records,distinct_incident_ids,reported_customer_sum
+2025-12-04_1600,45,45,2350
+2025-12-04_1700,35,35,2701
+2026-01-18_0900,523,523,128186

@@ -1,0 +1,12 @@
+etr_profile,count_revision_status,source_rows,customers_out_nonmissing,customers_out_median,customers_out_min,customers_out_max,predicted_events_nonmissing,predicted_events_median,predicted_events_min,predicted_events_max,crews_nonmissing,crews_median,crews_min,crews_max,crew_hours_nonmissing,crew_hours_median,crew_hours_min,crew_hours_max,event_count_nonmissing,event_count_median,event_count_min,event_count_max,customer_count_nonmissing,customer_count_median,customer_count_min,customer_count_max
+CAPE BRETON RURAL,unverified,7,0,,,,0,,,,0,,,,0,,,,7,0.0,0.0,3.0,7,0.0,0.0,3.0
+CAPE BRETON URBAN,unverified,7,0,,,,0,,,,0,,,,0,,,,7,0.0,0.0,0.0,7,0.0,0.0,0.0
+METRO CITY CENTER,unverified,7,0,,,,0,,,,0,,,,0,,,,7,0.0,0.0,22.0,7,0.0,0.0,90.0
+METRO RURAL,unverified,7,0,,,,0,,,,0,,,,0,,,,7,0.0,0.0,29.0,7,0.0,0.0,186.0
+METRO UNDERGROUND,unverified,7,0,,,,0,,,,0,,,,0,,,,7,0.0,0.0,0.0,7,0.0,0.0,0.0
+METRO URBAN,unverified,7,0,,,,0,,,,0,,,,0,,,,7,1.0,0.0,46.0,7,74.0,0.0,1212.0
+NORTHEAST RURAL,unverified,7,0,,,,0,,,,0,,,,0,,,,7,0.0,0.0,11.0,7,0.0,0.0,102.0
+NORTHEAST URBAN,unverified,7,0,,,,0,,,,0,,,,0,,,,7,0.0,0.0,0.0,7,0.0,0.0,0.0
+WESTERN RURAL,unverified,7,0,,,,0,,,,0,,,,0,,,,7,26.0,0.0,88.0,7,126.0,0.0,10823.0
+WESTERN URBAN,unverified,7,0,,,,0,,,,0,,,,0,,,,7,3.0,0.0,24.0,7,24.0,0.0,2751.0
+X - BLUE SKY DAY ETR (DEFAULT),unverified,7,0,,,,0,,,,0,,,,0,,,,0,,,,0,,,

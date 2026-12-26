@@ -1,0 +1,15 @@
+Subject: NSPI capstone – preliminary data clarification and additional information
+
+Hi Mike and team,
+
+Thank you for the datasets and guidance provided so far. We have completed the initial structural validation and exploratory analysis, and identified several areas where your clarification would help us interpret the data correctly.
+
+Attached is a prioritized information request covering incident identifiers, ETR issuance and revision history, storm attribution, historical weather and crew availability, as well as a walkthrough of the current process. The questions are intended to clarify the existing information, rather than request duplicate workbooks.
+
+Where full historical information is unavailable, a representative storm example, an approved aggregate extract, a brief explanation or referral to the relevant contact would be helpful. Please flag any information that is not recorded. We will follow your approved data handling and transfer arrangements.
+
+We would appreciate the opportunity to review the highest-priority items during our next meeting.
+
+Thank you,
+Group 13
+Dalhousie University

@@ -1,0 +1,5 @@
+snapshot_id,region,records,crew_present,unknown_device_cause,median_reported_remaining_hours,median_reported_elapsed_hours,reported_current_customers_sum
+INFOVIEW_2020-09-22_EXPORT_01,Cape Breton,5,4,5,5.9110000000000005,0.9940000000000001,23
+INFOVIEW_2020-09-22_EXPORT_01,Metro,4,3,4,21.7155,3.4225000000000003,49
+INFOVIEW_2020-09-22_EXPORT_01,Northeast,4,3,4,6.320500000000001,1.6800000000000002,72
+INFOVIEW_2020-09-22_EXPORT_01,West,32,8,31,37.28,1.842,3271

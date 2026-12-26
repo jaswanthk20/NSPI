@@ -1,0 +1,3 @@
+snapshot_id,row_scope,source_rows,events_nonmissing,events_median,events_min,events_max,ci_nonmissing,ci_median,ci_min,ci_max
+2025-12-04_1600,total,2,2,45.0,45.0,45.0,2,2350.0,2350.0,2350.0
+2025-12-04_1700,total,2,2,35.0,35.0,35.0,2,2701.0,2701.0,2701.0

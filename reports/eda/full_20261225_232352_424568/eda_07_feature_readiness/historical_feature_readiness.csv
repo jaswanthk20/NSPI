@@ -1,0 +1,15 @@
+field,availability_decision,nonmissing_records,missing_pct,distinct_nonmissing,verification_needed
+territory,candidate,155545,0.0,4,Validate availability at first ETR and stable coding
+depot,candidate,155545,0.0,33,Validate historical mapping and initial availability
+feeder,candidate,155542,0.001928702304799254,450,Validate historical mapping and unseen feeders
+feeder_section,candidate,144631,7.0166189848596865,1612,Missingness and historical reference coverage
+source,candidate,155541,0.0025716030730656724,423,Confirm operational meaning and availability
+begin_datetime,candidate,155545,0.0,126724,Known onset may differ from report/issuance time
+customer_interruptions,conditional,155545,0.0,3175,Confirm initial versus final customer count
+problem_cause,conditional,155545,0.0,44,May be assessed too late for initial ETR
+problem_device,conditional,155545,0.0,63,May be assessed too late for initial ETR
+cea,conditional,155545,0.0,10,"May be final classification, not storm indicator"
+customer_hours,exclude,155545,0.0,75245,Outcome / potential target leakage
+duration_hours,target_only,155545,0.0,46275,Reported duration; compare timestamp-derived alternative
+restore_datetime,target_only,155544,0.0006429007682664181,133756,Actual restoration; never initial predictor
+incident_id,join_only,155545,0.0,152568,Nonunique; not a model feature

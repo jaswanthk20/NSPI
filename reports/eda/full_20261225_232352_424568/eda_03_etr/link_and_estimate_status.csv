@@ -1,0 +1,9 @@
+link_status,estimate_status,incident_ids,outage_rows,etr_rows
+etr_only,no_eligible_etr,81976,0,81976
+etr_only,one_distinct_eligible,67421,0,67421
+nonunique_match,multiple_distinct_eligible,18,45,45
+nonunique_match,no_eligible_etr,4,13,5
+nonunique_match,one_distinct_eligible,1670,4559,1672
+one_to_one,no_eligible_etr,59,59,59
+one_to_one,one_distinct_eligible,147741,147741,147741
+outage_only,no_linked_etr,3076,3128,0

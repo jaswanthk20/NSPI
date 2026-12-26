@@ -1,0 +1,7 @@
+recorded,proposed,outage_records
+outside_valid_windows,outside_valid_windows,78004
+one_candidate_window,outside_valid_windows,39245
+one_candidate_window,one_candidate_window,24308
+outside_valid_windows,one_candidate_window,6840
+overlapping_candidate_windows,one_candidate_window,5024
+overlapping_candidate_windows,outside_valid_windows,2124

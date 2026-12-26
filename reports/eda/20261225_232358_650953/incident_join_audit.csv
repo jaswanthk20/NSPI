@@ -1,0 +1,6 @@
+cardinality,incident_ids,outage_rows,etr_rows,naive_inner_join_rows
+etr_only,149397,0,149397,0
+many_to_many,21,53,51,135
+many_to_one,1671,4564,1671,4564
+one_to_one,147800,147800,147800,147800
+outage_only,3076,3128,0,0

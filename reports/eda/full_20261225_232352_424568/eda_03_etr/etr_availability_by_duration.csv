@@ -1,0 +1,15 @@
+duration_class,estimate_status,outage_records,distinct_incidents
+0–1 minute,no_eligible_etr,5,5
+0–1 minute,no_linked_etr,5,5
+0–1 minute,one_distinct_eligible,389,343
+1–60 minutes,multiple_distinct_eligible,6,2
+1–60 minutes,no_eligible_etr,21,13
+1–60 minutes,no_linked_etr,413,385
+1–60 minutes,one_distinct_eligible,16255,15118
+>1 hour,multiple_distinct_eligible,39,16
+>1 hour,no_eligible_etr,46,45
+>1 hour,no_linked_etr,2707,2683
+>1 hour,one_distinct_eligible,135584,133896
+ineligible,one_distinct_eligible,4,4
+zero,no_linked_etr,3,3
+zero,one_distinct_eligible,68,62
